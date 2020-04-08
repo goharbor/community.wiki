@@ -18,6 +18,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - step by step guide: https://github.com/goharbor/harbor-operator/pull/32 
         - please have a try, feedbacks are welcome!
 - p2p demo - Steven Zou
+    - [Overall introduction](https://docs.google.com/document/d/1Lc54kMXRi23dU_TDIljxEcmuN_gux6dqp6Rur7mCess/edit?usp=sharing)
 
 ### Discussion Topics:
 -
