@@ -4,6 +4,7 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+
 ## 4/8/2020 
 ### Agenda
 - Harbor 2.0 status update
