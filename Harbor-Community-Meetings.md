@@ -1,14 +1,19 @@
 # Harbor Community Meetings Agenda and Notes
+This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
+You can find slides of previous meeting on [Harbor wiki](https://github.com/goharbor/community/tree/master/conf-calls)
 _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule and additional details._
+If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## 4/8/2020
 ### Agenda:
-* 
-* 
-* 
+- Harbor 2.0 status update
+    - bug status till RC milestone
+        - 69 opened (https://github.com/goharbor/harbor/issues?q=is%3Aissue+is%3Aopen+label%3Atarget%2F2.0.0)
+        - FC build for early access and testing: https://storage.googleapis.com/harbor-builds/harbor-offline-installer-v2.0.0-build.3252.tgz 
+- Harbor 2.1 plan introduction
 
 ### Demos:
-* 
+- Deploy harbor to local cluster (Kind) with operator - ZiMing Zhang
 
 ### Discussion Topics:
 * 
