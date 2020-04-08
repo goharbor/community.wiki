@@ -15,6 +15,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - non-blocking GC's proposal needs reviewing:
         - https://github.com/goharbor/community/pull/133 
 - [CNCF SIG-Security - Harbor Project self assessment](https://docs.google.com/document/d/1OiBGl2D2kBUjLEippHUPgpZgSDTFIeCwpA6RxzQJpoc/edit)
+- [P2P Working Group - Integrations Between Harbor and P2P Providers](https://docs.google.com/document/d/1Lc54kMXRi23dU_TDIljxEcmuN_gux6dqp6Rur7mCess/edit)
+
 ### Demos
 - Deploy harbor to local cluster (Kind) with operator - ZiMing Zhang
     - step by step guide: https://github.com/goharbor/harbor-operator/pull/32 
