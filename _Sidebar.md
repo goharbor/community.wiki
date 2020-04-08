@@ -1,1 +1,1 @@
-[Harbor Community Meetings Agenda](https://github.com/goharbor/community/wiki/Harbor-Community-Meetings)
+[Harbor Community Meeting Agenda](https://github.com/goharbor/community/wiki/Harbor-Community-Meetings)
