@@ -9,9 +9,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - RC released! https://github.com/goharbor/harbor/releases/tag/v2.0.0-rc1
 - Harbor 2.1 plan introduction
   - 2.1 feature suggestions - https://github.com/orgs/goharbor/projects/1
-  - non-blocking GC's proposal https://github.com/goharbor/community/pull/133
-  - Proxy cache proposal https://github.com/goharbor/harbor/issues/8082
-  - Support for p2p https://github.com/goharbor/harbor/issues/6890
+    - non-blocking GC's proposal https://github.com/goharbor/community/pull/133
+    - Proxy cache proposal https://github.com/goharbor/harbor/issues/8082
+    - Support for p2p https://github.com/goharbor/harbor/issues/6890
 - Harbor (core) Operator
   - [V0.5.0](https://github.com/goharbor/harbor-operator/releases/tag/v0.5.0) is available now
     - Deploy harbor stack (required + optional (Clair, ChartMuseum and Notary)
