@@ -46,6 +46,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Setup periodical(24h) running the pipeline on top of GitHub Actions to run verification testing cases
     - Testing cases will reuse the current cases running in the nightly pipeline against GCR, Dockerhub and ECR
     - Publish daily verification testing report
+
+    | Harbor | GCR | ECR | Dockhub | ... |
+    |-------|------|-----|--------|-----|
+    |1.10 | N  | Push:Y Pull:N | Y | ...|
+    |2.0 | Y  | Y | Y | ...|
+
   - Discussion [details](https://docs.google.com/document/d/1Qu8KvxhJSIFSaeavb-IZ_Gn-B5svLyaJZB6m8xVBFM0/edit?usp=sharing)
 
 ## 4/8/2020 
