@@ -5,6 +5,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 4/22/2020
 
 ### Agenda
+- Harbor 2.0 status update
+  - RC released!
+    https://github.com/goharbor/harbor/releases/tag/v2.0.0-rc1
 
 - Harbor (core) Operator
   - [V0.5.0](https://github.com/goharbor/harbor-operator/releases/tag/v0.5.0) is available now
