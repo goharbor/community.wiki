@@ -32,7 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Feedback is welcomed
   - We have weekly DEV status sync meeting, you can find the minutes [here](https://github.com/goharbor/community/blob/master/workgroups/wg-operator/README.md#meetings).
 - Replication adapter compatibility verification testing framework - Replication WG
-  - Harbor has many replication adapters to adapter kinds of container registries
+  - Harbor has many replication adapters to adapt kinds of container registries
     - harbor(base)/docker registry: Wenkai Yin
     - Docker Hub: De Chen
     - Ali-ACR: Frank Kong
