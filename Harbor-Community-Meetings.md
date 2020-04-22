@@ -2,7 +2,51 @@
 This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
+## 4/22/2020
 
+### Agenda
+
+- Harbor (core) Operator
+  - [V0.5.0](https://github.com/goharbor/harbor-operator/releases/tag/v0.5.0) is available now
+    - Deploy harbor stack (required + optional (Clair, ChartMuseum and Notary)
+    - Delete stack
+    - Update(Provision optional components)
+  - Follow the [installation guide](https://github.com/goharbor/harbor-operator/blob/master/docs/installation/installation.md) to have a try
+    - Feedback is welcomed
+  - Great thanks to OVH team(Pierre, Jérémie and Maxime) and ZiMing from VMware Harbor team
+  - Next:
+    - CR per component (separate reconcile process)
+    - Provide chart for deploying operator
+- Harbor Cluster Operator
+  - V0.5 is planned. You can check the plan items [here](https://github.com/goharbor/harbor-cluster-operator/projects/1).
+  - Coding has been started
+    - [PRs](https://github.com/goharbor/harbor-cluster-operator/pulls) are opened to the whole community
+      - Welcome reviews!
+  - You can find the related design documents in the [docs](https://github.com/goharbor/harbor-cluster-operator/tree/master/docs) folder
+    - Feedback is welcomed
+  - We have weekly DEV status sync meeting, you can find the minutes [here](https://github.com/goharbor/community/blob/master/workgroups/wg-operator/README.md#meetings).
+- Replication adapter compatibility verification testing framework - Replication WG
+  - Harbor has many replication adapters to adapter kinds of container registries
+    - harbor(base)/docker registry: Wenkai Yin
+    - Docker Hub: De Chen
+    - Ali-ACR: Frank Kong
+    - AWS-ECR/GCR: Ziming Zhang 
+    - helm hub: Mingming Pei
+    - hua wei SWR:  QINGDOU
+    - Jfrog/quay.(io): Chengyu Zhang
+    - gitlab: @lxShaDoWxl
+  - Other adapters are on the way (pending)
+    - TCR (Tencent container registry)
+    - DTR
+  - We need a way to make sure the adapters can work/still do work well with the given supporting Harbor versions
+    - Harbor is upgrading
+    - External registries (services) are upgrading
+  - Draft ideas
+    - A separate repository under goharbor
+    - Setup periodical(24h) running the pipeline on top of GitHub Actions to run verification testing cases
+    - Testing cases will reuse the current cases running in the nightly pipeline against GCR, Dockerhub and ECR
+    - Publish daily verification testing report
+  - Discussion [details](https://docs.google.com/document/d/1Qu8KvxhJSIFSaeavb-IZ_Gn-B5svLyaJZB6m8xVBFM0/edit?usp=sharing)
 
 ## 4/8/2020 
 ### Agenda
