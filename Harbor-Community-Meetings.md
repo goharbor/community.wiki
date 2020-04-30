@@ -11,10 +11,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - https://github.com/goharbor/harbor/issues/10167
 
   - proxy cache
-   - https://github.com/goharbor/harbor/issues/8082
+    - https://github.com/goharbor/harbor/issues/8082
 
   - external scanner pull permissions required
-   - https://github.com/goharbor/harbor/issues/11574
+    - https://github.com/goharbor/harbor/issues/11574
 
 ## 4/22/2020
 
