@@ -9,10 +9,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - A meeting focused on feature planning for v2.1 with Harbor maintainers
   - online non-blocking GC
     - https://github.com/goharbor/harbor/issues/10167
-
   - proxy cache
     - https://github.com/goharbor/harbor/issues/8082
-
   - external scanner pull permissions required
     - https://github.com/goharbor/harbor/issues/11574
 
