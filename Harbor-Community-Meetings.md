@@ -3,7 +3,18 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 4/29/2020
 
+### Agenda
+- A meeting focused on feature planning for v2.1 with Harbor maintainers
+- online non-blocking GC
+https://github.com/goharbor/harbor/issues/10167
+
+- proxy cache
+https://github.com/goharbor/harbor/issues/8082
+
+- external scanner pull permissions required
+https://github.com/goharbor/harbor/issues/11574
 
 ## 4/22/2020
 
