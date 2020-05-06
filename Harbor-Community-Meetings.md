@@ -4,9 +4,10 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## 5/5/2020
+### Agenda
+- Go over proxy cache design at https://github.com/goharbor/harbor/issues/11658
 
 ## 4/29/2020
-
 ### Agenda
 - A meeting focused on feature planning for v2.1 with Harbor maintainers
   - online non-blocking GC
