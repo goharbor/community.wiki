@@ -5,7 +5,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## 5/20/2020
 ### Agenda
-Harbor 2.0 is released!
+Harbor 2.0 is released!  
 Harbor CNCF Webinar on May 28th, [register here](https://zoom.us/webinar/register/2815882601872/WN_dVQGhggoQXmJ1rKPugEKyg)
 
 
