@@ -11,6 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - https://github.com/stonezdj/community/blob/pull_through_proxy/proposals/new/pull_through_proxy_cache.md
   - Harbor Helm 2.0 is out!!
 
+
 ## 5/20/2020
 ### Agenda
 Harbor 2.0 is released!  
@@ -20,6 +21,7 @@ Harbor CNCF Webinar on May 28th, [register here](https://zoom.us/webinar/registe
 ## 5/5/2020
 ### Agenda
 - Go over proxy cache design at https://github.com/goharbor/harbor/issues/11658
+
 
 ## 4/29/2020
 ### Agenda
@@ -31,8 +33,8 @@ Harbor CNCF Webinar on May 28th, [register here](https://zoom.us/webinar/registe
   - external scanner pull permissions required
     - https://github.com/goharbor/harbor/issues/11574
 
-## 4/22/2020
 
+## 4/22/2020
 ### Agenda
 - Harbor 2.0 status update
   - RC released! https://github.com/goharbor/harbor/releases/tag/v2.0.0-rc1
