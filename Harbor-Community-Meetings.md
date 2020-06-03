@@ -3,6 +3,14 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 6/3/2020
+### Agenda
+- A registry for Machine Learning workloads on Kubernetes
+  - Caicloud (https://intl.caicloud.io/) present proposal for OCI-distributed artifacts
+  - proxy cache spec
+    - https://github.com/stonezdj/community/blob/pull_through_proxy/proposals/new/pull_through_proxy_cache.md
+  - Harbor Helm 2.0 is out!!
+
 ## 5/20/2020
 ### Agenda
 Harbor 2.0 is released!  
