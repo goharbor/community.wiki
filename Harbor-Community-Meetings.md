@@ -3,6 +3,19 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+
+## 6/17/2020
+### Agenda
+- releases update
+  - 2.0.1 RC out including fixes for trivy scanner, replication, tag retention, UI
+  - helm 1.4.1 will be out next week
+  - good progress on v2.1 (proxy cache, non-blocking gc, p2p integration (Dragonfly, Kraken)
+- community updates
+  - Harbor graduated from CNCF!! Woohoooo!!
+- proxy cache spec  
+- sysdig sharing (https://sysdig.com/)
+
+
 ## 6/3/2020
 ### Agenda
 - A registry for Machine Learning workloads on Kubernetes
