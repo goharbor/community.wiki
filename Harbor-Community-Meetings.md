@@ -14,6 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - community updates
   - Harbor graduated from CNCF!! Woohoooo!!
 - proxy cache spec  
+  - https://github.com/goharbor/community/pull/144
 - sysdig sharing (https://sysdig.com/)
 
 
