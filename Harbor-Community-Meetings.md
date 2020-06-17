@@ -7,9 +7,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 6/17/2020
 ### Agenda
 - releases update
-  - 2.0.1 RC out including fixes for trivy scanner, replication, tag retention, UI
+  - v2.0.1 RC out including fixes for trivy scanner, replication, tag retention, UI
   - helm 1.4.1 will be out next week
   - good progress on v2.1 (proxy cache, non-blocking gc, p2p integration (Dragonfly, Kraken)
+  - please upgrade to v1.10.3 (https://github.com/goharbor/harbor/releases/tag/v1.10.3) if you are on v1.10.1 or v1.10.2
 - community updates
   - Harbor graduated from CNCF!! Woohoooo!!
 - proxy cache spec  
