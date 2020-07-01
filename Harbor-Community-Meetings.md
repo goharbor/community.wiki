@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Harbor graduation from CNCF - https://www.cncf.io/announcement/2020/06/23/cloud-native-computing-foundation-announces-harbor-graduation/
 - Sysdig Image Scanner for Harbor - https://docs.google.com/presentation/d/1qeb8TU4RMJ_IejT3GvrpIBz3oiqiU42Cjrfibt57Hiw/edit?usp=sharing
 - non-blocking GC demo 
+- Alvaro showed a demo of OIDC automatic onboarding of Harbor users using `email` for example. Adidas needed this work
 
 ## 6/17/2020
 ### Agenda
