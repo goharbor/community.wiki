@@ -3,6 +3,10 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 7/1/2020
+- Harbor graduation from CNCF - https://www.cncf.io/announcement/2020/06/23/cloud-native-computing-foundation-announces-harbor-graduation/
+- Sysdig Image Scanner for Harbor - https://docs.google.com/presentation/d/1qeb8TU4RMJ_IejT3GvrpIBz3oiqiU42Cjrfibt57Hiw/edit?usp=sharing
+- non-blocking GC demo 
 
 ## 6/17/2020
 ### Agenda
@@ -15,7 +19,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Harbor graduated from CNCF!! Woohoooo!!
 - proxy cache spec  
   - https://github.com/goharbor/community/pull/144
-
 
 
 ## 6/3/2020
