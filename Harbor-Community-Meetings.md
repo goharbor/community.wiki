@@ -5,6 +5,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## 7/15/2020
 - Harbor Roadmap is documented at https://github.com/goharbor/harbor/blob/master/ROADMAP.md
+- releases update
+  - v2.0.1 out
+  - v1.10.4 out
+  - v2.2 feature planning underway
+- Proxy Cache Demo 
+
 
 ## 7/1/2020
 - Harbor graduation from CNCF - https://www.cncf.io/announcement/2020/06/23/cloud-native-computing-foundation-announces-harbor-graduation/
