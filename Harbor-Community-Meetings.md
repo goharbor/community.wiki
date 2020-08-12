@@ -7,6 +7,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 - Replication adapter verification testing framework demo - by Ziming Zhang
 - State of docker-registry (Boris Bobrov)
+- v2.1 release 
+  - 8/17 - RC1
+  - 8/27 - RC2
+  - 9/3 - GA
+
 
 ## 7/15/2020
 - Harbor Roadmap is documented at https://github.com/goharbor/harbor/blob/master/ROADMAP.md
