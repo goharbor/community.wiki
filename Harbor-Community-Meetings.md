@@ -11,7 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - 8/17 - RC1
   - 8/27 - RC2
   - 9/3 - GA
-
+- Harbor for machine learning artifacts proposal - https://github.com/goharbor/community/pull/143
 
 ## 7/15/2020
 - Harbor Roadmap is documented at https://github.com/goharbor/harbor/blob/master/ROADMAP.md
