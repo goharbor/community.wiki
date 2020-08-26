@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 8/26/2020
 
 - Harbor cluster operator preview demo - by Steven Zou
+  - [Presentation slides](https://drive.google.com/file/d/1R6Rwr_sssg5kaycIqeTGZHWgnnfxA5AZ/view?usp=sharing)
 
 ## 8/12/2020
 
