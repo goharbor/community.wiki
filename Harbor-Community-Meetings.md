@@ -7,7 +7,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 - Harbor cluster operator preview demo - by Steven Zou
   - [Presentation slides](https://drive.google.com/file/d/1R6Rwr_sssg5kaycIqeTGZHWgnnfxA5AZ/view?usp=sharing)
-
+recording : https://zoom.us/rec/share/_P1fAY3Z0H1LZLP_uQbuQJBxT7zXeaa81CMdrvYPz0hl3dQmMe_iteluPG_ioOLL?startTime=1598446889000
+pw= mKE*0ebf
+ 
 ## 8/12/2020
 
 - Replication adapter verification testing framework demo - by Ziming Zhang
