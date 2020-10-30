@@ -3,6 +3,11 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 11/4/2020
+
+- Harbor container webhook demo - by Cameron McAvoy
+  - repo: https://github.com/indeedeng-alpha/harbor-container-webhook
+
 ## 8/26/2020
 
 - Harbor cluster operator preview demo - by Steven Zou
