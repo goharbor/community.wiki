@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 11/4/2020
 
 - Harbor container webhook demo - by Cameron McAvoy
+  - [slides](https://docs.google.com/presentation/d/1XbqMYGPidvJu6BN_WSYwqRJiSnazetbNOS4zXJssYCQ/edit?usp=sharing)
   - repo: https://github.com/indeedeng-alpha/harbor-container-webhook
 
 ## 8/26/2020
