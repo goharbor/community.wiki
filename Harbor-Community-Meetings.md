@@ -12,8 +12,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - TGIK Episode 138 focused on Harbor - https://www.youtube.com/watch?v=gNMZOlEKJnI&list=PL7bmigfV0EqQzxcNpmcdTJ9eFRPBe-iZa&index=1&t=86s&ab_channel=VMwareCloudNativeApps
 - Harbor in Kubecon North America
   - Lightning talk : [Harbor at the Edge](https://kccncna20.sched.com/event/fGWK/simplify-application-deployment-at-the-edge-with-harbor-michael-michael-harbor?iframe=no&w=100%&sidebar=yes&bg=no)
-
-
+  - [Harbor - Enterprise Cloud Native Artifact Registry](https://kccncna20.sched.com/event/ekI5/harbor-enterprise-cloud-native-artifact-registry-steven-zou-daniel-jiang-alex-xu-steven-ren-vmware?iframe=no&w=100%&sidebar=yes&bg=no)
+  - [Managing Cloud Native Artifacts for Large Scale Kubernetes Cluster](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/)
 
 ## 8/26/2020 
 - Harbor cluster operator preview demo - by Steven Zou
