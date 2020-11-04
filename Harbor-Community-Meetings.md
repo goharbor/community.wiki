@@ -10,8 +10,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - repo: https://github.com/indeedeng-alpha/harbor-container-webhook
 - Prometheus Integration
 - TGIK Episode 138 focused on Harbor - https://www.youtube.com/watch?v=gNMZOlEKJnI&list=PL7bmigfV0EqQzxcNpmcdTJ9eFRPBe-iZa&index=1&t=86s&ab_channel=VMwareCloudNativeApps
-## 8/26/2020
+- Harbor in Kubecon North America
+  - Lightning talk : [Harbor at the Edge](https://kccncna20.sched.com/event/fGWK/simplify-application-deployment-at-the-edge-with-harbor-michael-michael-harbor?iframe=no&w=100%&sidebar=yes&bg=no)
 
+
+
+## 8/26/2020 
 - Harbor cluster operator preview demo - by Steven Zou
   - [Presentation slides](https://drive.google.com/file/d/1R6Rwr_sssg5kaycIqeTGZHWgnnfxA5AZ/view?usp=sharing)
 recording : https://zoom.us/rec/share/_P1fAY3Z0H1LZLP_uQbuQJBxT7zXeaa81CMdrvYPz0hl3dQmMe_iteluPG_ioOLL?startTime=1598446889000
