@@ -9,7 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - [slides](https://docs.google.com/presentation/d/1XbqMYGPidvJu6BN_WSYwqRJiSnazetbNOS4zXJssYCQ/edit?usp=sharing)
   - repo: https://github.com/indeedeng-alpha/harbor-container-webhook
 - Prometheus Integration
-- TGIK Episodee 138 focused on Harbor - https://www.youtube.com/watch?v=gNMZOlEKJnI&list=PL7bmigfV0EqQzxcNpmcdTJ9eFRPBe-iZa&index=1&t=86s&ab_channel=VMwareCloudNativeApps
+- TGIK Episode 138 focused on Harbor - https://www.youtube.com/watch?v=gNMZOlEKJnI&list=PL7bmigfV0EqQzxcNpmcdTJ9eFRPBe-iZa&index=1&t=86s&ab_channel=VMwareCloudNativeApps
 ## 8/26/2020
 
 - Harbor cluster operator preview demo - by Steven Zou
