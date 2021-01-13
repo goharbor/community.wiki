@@ -4,7 +4,7 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
-## 11/18/2020
+## 1/13/2021
 - Demo: Shikhar Bajaj from VMware will share Harbor registry for mitigating against Dockerhub rate limiting
 
 ## 11/18/2020
