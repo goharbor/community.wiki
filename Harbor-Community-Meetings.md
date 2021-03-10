@@ -3,6 +3,49 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 3/10/2021
+
+Harbor community meeting
+
+* [Jonas PR on project maintainer](https://github.com/goharbor/community/issues/115)
+
+
+We’re delighted to announce the general availability of [Harbor v2.2](https://github.com/goharbor/harbor/releases/tag/v2.2.0).  With notable features such as
+
+* Multi-projects scoped robots
+* Prometheus-driven telemetry
+* Proxy caching capability extended to GCR, Quay.io, ECR, & ACR
+* OIDC auth admin group support, achieving parity with LDAP auth
+* Dell EMC ECS S3 storage support
+* Aqua CSP Enterprise Scanner Integration
+* Clair image scanner deprecated
+
+2020 was a big year for Harbor, chock full of highlights including
+
+* 1st VMware-originated project to graduate from CNCF; started in VMware Beijing R&D 2016
+* Project stats as of today: 14.1k Github stars, 143 releases, 14 maintainers across 5 companies, 3.6k forks
+* 1st OSS registry to fully support OCI specs
+* 18 OSS releases in 2020 
+* 1st registry to support ML (Machine Learning) on K8s artifacts such as Kubeflow data models
+* Proxy Cache capability producing significant savings by reducing the effect of Dockerhub’s rate limiting
+* Harbor Operator delivering HA and superior Day 2 management capabilities
+* Commercial products based on Harbor - VMware Tanzu Network Registry, OVH Cloud Registry, SUSE CaaS Registry, Tencent Enterprise Registry, Rancher Registry, Container-Registry.com & more
+* Adopters running Harbor in production - JD.com, Tencent, Bytedance, Huawei, China Unicom, China Mobile, Intel, Dish Network, Salesforce, Agoda, TrendMicro & many more
+
+If you’re a user of Harbor and want to share any feedback, we’d love to hear from you here 
+
+In 2021, the team will focus on
+
+* Hardening the Harbor Operator; great hook for any company offering Harbor *aaS
+* Harbor Lite for Edge: a lightweight registry serving workloads at edge nodes
+* Increasing our involvement in Notary v2 upstream for better image provenance capabilities 
+* Increasing out involvement in Docker Distribution upstream
+* Strengthening ecosystem partnerships
+* Improving Security posturing
+* Improving performance and scalability
+* Releasing an ARM64-based Harbor
+Jonas PR on project maintainer
+
 ## 1/27/2021
 
 - Introduction and demo: Harbor CLI by Hin Lam
