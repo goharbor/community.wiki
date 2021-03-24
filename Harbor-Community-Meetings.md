@@ -4,7 +4,7 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
-## 3/10/2021
+## 3/24/2021
 
 Harbor community meeting
 
