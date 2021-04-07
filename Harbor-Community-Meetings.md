@@ -9,6 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 Harbor community meeting
 
 * JobService Metrics & Metrics dashboard sample
+* kubecon maintainers track session on May 5
 
 
 
