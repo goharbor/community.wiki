@@ -10,6 +10,7 @@ Harbor community meeting
 
 * JobService Metrics & Metrics dashboard sample
 * kubecon maintainers track session on May 5
+* Template PR https://github.com/goharbor/harbor/pull/14271
 
 
 
