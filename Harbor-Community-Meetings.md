@@ -14,7 +14,7 @@ Harbor community meeting
   - May 5, 2:00 PM (CEST): https://community.cncf.io/events/details/cncf-cncf-project-office-hours-presents-harbor-project-office-hours-1/
   - May 6, 2:15 PM (CEST): https://community.cncf.io/events/details/cncf-cncf-project-office-hours-presents-harbor-project-office-hours-2/
 * Docs process Improvements. https://github.com/goharbor/harbor/issues/14590
-* Proposal for build multi arch images
+* Proposal for build multi arch images. https://github.com/goharbor/community/pull/159
 
 
 
