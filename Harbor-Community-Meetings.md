@@ -4,6 +4,17 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+## 4/21/2021
+
+Harbor community meeting
+
+* kubecon maintainers track session on May 5 - https://sched.co/iE6X
+* Kubecon office hours on May 4/5/6
+* Proposal for build multi arch images
+* Improvements to docs process. https://github.com/goharbor/harbor/pull/14271
+
+
+
 ## 4/7/2021
 
 Harbor community meeting
@@ -12,6 +23,7 @@ Harbor community meeting
 * kubecon maintainers track session on May 5
 * Template PR https://github.com/goharbor/harbor/pull/14271
 * Kubecon session - https://sched.co/iE6X
+
 
 
 ## 3/24/2021
