@@ -8,10 +8,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 Harbor community meeting
 
-* kubecon maintainers track session on May 5 - https://sched.co/iE6X
+* Kubecon maintainers track session on May 5 - https://sched.co/iE6X
 * Kubecon office hours on May 4/5/6
+  - May 4, 2:00 PM (CEST): https://community.cncf.io/events/details/cncf-cncf-project-office-hours-presents-harbor-project-office-hours/
+  - May 5, 2:00 PM (CEST): https://community.cncf.io/events/details/cncf-cncf-project-office-hours-presents-harbor-project-office-hours-1/
+  - May 6, 2:15 PM (CEST): https://community.cncf.io/events/details/cncf-cncf-project-office-hours-presents-harbor-project-office-hours-2/
+* Docs process Improvements. https://github.com/goharbor/harbor/issues/14590
 * Proposal for build multi arch images
-* Improvements to docs process. https://github.com/goharbor/harbor/issues/14590
 
 
 
