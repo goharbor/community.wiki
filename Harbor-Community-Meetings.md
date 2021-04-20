@@ -11,7 +11,7 @@ Harbor community meeting
 * kubecon maintainers track session on May 5 - https://sched.co/iE6X
 * Kubecon office hours on May 4/5/6
 * Proposal for build multi arch images
-* Improvements to docs process. https://github.com/goharbor/harbor/pull/14271
+* Improvements to docs process. https://github.com/goharbor/harbor/issues/14590
 
 
 
