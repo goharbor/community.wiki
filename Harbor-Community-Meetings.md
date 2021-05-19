@@ -8,7 +8,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 Harbor community meeting
 
-* Harbor Operator v1.0.0 introduction
+* Harbor Operator v1.0.0 brief introduction and next plan
 * Proposal:[Replication bandwidth limit](https://github.com/goharbor/community/pull/163)
 
 
