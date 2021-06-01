@@ -4,6 +4,13 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+## 6/1/2021
+
+Harbor community meeting
+
+* Proposal:[Backup Hosting Harbor Images in TCR](https://github.com/goharbor/community/pull/166)
+
+
 ## 5/19/2021
 
 Harbor community meeting
