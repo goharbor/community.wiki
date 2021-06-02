@@ -9,7 +9,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 Harbor community meeting
 
 * Proposal:[Backup Hosting Harbor Images in TCR](https://github.com/goharbor/community/pull/166)
-
+* upcoming v2.3 release 
+* v2.4 feature requests
 
 ## 5/19/2021
 
