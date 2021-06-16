@@ -8,6 +8,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 Harbor community meeting
 
 * Proposal:[Image Acceleration(Apparate)](https://github.com/goharbor/community/pull/165)
+* PR: [Robot account replication](https://github.com/goharbor/harbor/pull/14905)
 
 ## 6/2/2021
 
