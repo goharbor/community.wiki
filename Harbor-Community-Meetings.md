@@ -3,6 +3,13 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 6/29/2021
+
+Harbor community meeting
+
+* 2.4 plan
+* Talk about issue [Harbor Version Upgrade from 2 to 2.2 Causing Key Issue](https://github.com/goharbor/harbor/issues/14932)
+
 ## 6/16/2021
 
 Harbor community meeting
