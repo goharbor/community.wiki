@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 Harbor community meeting
 
+* 2.3 release!
 * 2.4 plan
 * Talk about issue [Harbor Version Upgrade from 2 to 2.2 Causing Key Issue](https://github.com/goharbor/harbor/issues/14932)
 
