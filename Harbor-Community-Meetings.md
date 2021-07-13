@@ -22,14 +22,6 @@ Harbor community meeting
 
 * 2.3 release!
 
-## 6/30/2021
-
-Harbor community meeting
-
-* 2.3 release!
-* 2.4 plan
-* Talk about issue [Harbor Version Upgrade from 2 to 2.2 Causing Key Issue](https://github.com/goharbor/harbor/issues/14932)
-
 ## 6/16/2021
 
 Harbor community meeting
