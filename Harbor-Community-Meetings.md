@@ -15,6 +15,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Alex Xu] - 2.4 plan and roadmap update
 * [Daniel Jiang] - Talk about issue [Harbor Version Upgrade from 2 to 2.2 Causing Key Issue](https://github.com/goharbor/harbor/issues/14932)
 * [Daniel Morinigo from Alauda] - Update the status of Harbor ARM release.
+* [Orlin Vasilev] - Streaming Community Meetings in YouTube?
 
 ## 6/30/2021
 
