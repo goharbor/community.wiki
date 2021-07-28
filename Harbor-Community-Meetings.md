@@ -10,6 +10,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ---
 
+
+## 7/28/2021 
+
+* [person presenting] - Topic + description
+* [ Orlin Vasilev ] - New Orgs to Contribute
+---
+
+
 ## 7/14/2021
 
 * [Alex Xu] - 2.4 plan and roadmap update
