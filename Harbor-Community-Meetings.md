@@ -14,7 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 7/28/2021 
 
 * [person presenting] - Topic + description
-* [ Orlin Vasilev ] - New Orgs to Contribute
+* [ Orlin Vasilev ] - New Orgs to Contribute; More often release notifications and process
 ---
 
 
