@@ -11,6 +11,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ---
 
 
+## 8/10/2021 
+
+* [ Qian Deng ] - Proposal 'add tracing'; https://github.com/goharbor/community/pull/171
+* [ Yan Wang ] - Proposal 'cosign integration'; https://github.com/goharbor/community/pull/172
+---
+
+
 ## 7/28/2021 
 
 * [person presenting] - Topic + description
