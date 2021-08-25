@@ -14,6 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 * [ Ziming Zhang ] - Harbor Operator v1.2.0 plan
 * [ Shengwen Yu ] - Proposal 'Stop scan job'; https://github.com/goharbor/community/pull/173
+* [Alex Xu] - Nominate Tianon Gravi as New maintainer
 ---
 
 ## 8/11/2021 
