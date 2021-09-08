@@ -10,6 +10,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ---
 
+## 9/08/2021 
+
+* [ Qian Deng ] - Demo 'Tracing'
+* [ Shengwen Yu ] - Demo 'Stop Scan Job'
+---
+
 ## 8/25/2021 
 
 * [ Ziming Zhang ] - Harbor Operator v1.2.0 plan
