@@ -10,6 +10,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ---
 
+## 9/22/2021 
+
+* v2.4 status update
+* 
+
+---
+
 ## 9/8/2021 
 
 * [ Qian Deng ] - Demo 'Tracing'
