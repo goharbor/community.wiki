@@ -10,6 +10,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ---
 
+## 10/6/2021
+
+* Cancelled: https://lists.cncf.io/g/harbor-users/message/230
+
+---
+
 ## 9/22/2021 
 
 * [Jiaolin Yang] - v2.4 status update
