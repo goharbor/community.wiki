@@ -13,7 +13,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 10/20/2021
 
 * [Santhosh Srinivasan] - [Peritus.AI](https://peritus.ai/): Community Intelligence Platform for Cloud Native Technologies
-
+* [Orlin Vasilev] - Nominate Vadim Bauer for Maintainer
 ---
 
 ## 10/6/2021
