@@ -12,6 +12,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 11/03/2021
 
 * Orlin Vasilev - Office Hours
+* Vadim Bauer - OIDC login issues
 
 ---
 
