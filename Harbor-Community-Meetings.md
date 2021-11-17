@@ -12,7 +12,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlin Vasilev] - Conferences - KubeCon China/EU, FOSDEM - maintainers track
 * [Orlin Vasilev] - maintainer
 * [Orlin Vasilev] - swag!
-* [Alex Xu] - 2.5 release
+* [Alex Xu] - 2.5 release - https://github.com/orgs/goharbor/projects/1 - release date Jan/Feb 2022
 
 ---
 ## 11/03/2021
