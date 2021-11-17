@@ -7,6 +7,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 11/17/2021
 
 * [Xianghui Feng/Zhaoyan Xu] - Arksec Scanner Adapter for Harbor Registry.
+* [Orlin Vasilev] - Vadim Bauer promoted to maintainer! Hurray!
+* [Orlin Vasilev] - Usage of [Peritus.AI] - https://github.com/goharbor/community/issues/179
+* [Orlin Vasilev] - Conferences - KubeCon China/EU, FOSDEM 
+* [Orlin Vasilev] - maintainer
 
 ---
 ## 11/03/2021
