@@ -8,7 +8,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 * [Stone Zhang] - Discuss issue https://github.com/goharbor/harbor/issues/15963
 * [Chenyu Zhang] - Demo https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment
-* [Orlin Vasilev] - Peritus.io is added to the channel soon we can use it!
+* [Orlin Vasilev] - Peritus.io is added to the channels soon we can use it!
 
 ---
 ## 11/17/2021
