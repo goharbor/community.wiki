@@ -9,6 +9,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Stone Zhang] - Discuss issue https://github.com/goharbor/harbor/issues/15963
 * [Chenyu Zhang] - Demo https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment
 * [Orlin Vasilev] - Peritus.io is added to the channels soon we can use it!
+* [Orlin Vasilev] - FOSDEM CFP opened "devroom containers"
+* [Orlin Vasilev] - Update on the GOVERNANECE.md - https://github.com/goharbor/community/pull/180
+* [Vadim Bauer] - https://github.com/szlabs/harbor-automation-4k8s - maybe Steven Zou can share thoughts on that repo
+* [Vadim Bauer] - https://github.com/container-registry/awesome-harbor
 
 ---
 ## 11/17/2021
