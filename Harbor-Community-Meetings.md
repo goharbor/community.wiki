@@ -4,10 +4,11 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 --- TEMPLATE ---
-## 11/30/2021
+## 12/01/2021
 
 * [Stone Zhang] - Discuss issue https://github.com/goharbor/harbor/issues/15963
 * [Chenyu Zhang] - Demo https://github.com/goharbor/perf/wiki/How-to-setup-a-monitoring-environment
+* [Orlin Vasilev] - Peritus.io is added to the channel soon we can use it!
 
 ---
 ## 11/17/2021
