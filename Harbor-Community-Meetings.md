@@ -9,6 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Chenyu Zhang] - Proposal 'Asynchronous update of artifact's pull_time and pull_count' https://github.com/goharbor/community/pull/183
 * [Orlin Vasilev] - Update on the GOVERNANECE.md - https://github.com/goharbor/community/pull/180
 * [Orlin Vasilev] - FOSDEM CFP opened "devroom containers" KubeCon EU closes in 2 days
+* [Orlin Vasilev] - Docs Working Group starting January!
 
 ## 12/01/2021
 
