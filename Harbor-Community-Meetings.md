@@ -4,6 +4,10 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 --- TEMPLATE ---
+## 12/15/2021
+
+* [Chenyu Zhang] - Proposal 'Asynchronous update of artifact's pull_time and pull_count' https://github.com/goharbor/community/pull/183
+
 ## 12/01/2021
 
 * [Stone Zhang] - Discuss issue https://github.com/goharbor/harbor/issues/15963
