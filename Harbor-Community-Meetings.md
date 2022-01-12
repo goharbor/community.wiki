@@ -5,7 +5,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## 01/12/2022
 
-* [Jiolin] - 2.5 release postpone 2 weeks
+* [Jiaolin] - 2.5 release postpone 2 weeks
 * [Orlin Vasilev] - FOSDEM 22  talk accepted Harbor - 101
 
 --- TEMPLATE ---
