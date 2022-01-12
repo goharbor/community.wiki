@@ -11,6 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 * [Jiaolin] - 2.5 release postpone 2 weeks - March 12th
 * [Orlin Vasilev] - FOSDEM 22  talk accepted Harbor - 101
+* [Orlin Vasilev] - Collect 2.6 requirements - https://github.com/goharbor/harbor/discussions/16214
 
 ## 12/15/2021
 
