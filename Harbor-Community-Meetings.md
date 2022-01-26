@@ -5,7 +5,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 --- TEMPLATE ---
-## 12/23/2022
+## 26/01/2022
+* [Yan Wang] - Cosign integration demo
 
 ## 01/12/2022
 
