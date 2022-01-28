@@ -8,7 +8,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 26/01/2022
 * [Yan Wang] - Cosign integration demo
 * [Orlix] - Harbor 2.5 release - date and announcement - Feb 11th - feature completion, March 11th - Release date!
-* [Yan Wang] - Maintainers track KubeConEU'22 
+* [Yan Wang] - Maintainers track KubeConEU'22
+* [Abbie] - Announcement of the Technical Writing Working Group - After Chinese New Year celebrations 
 
 
 ## 01/12/2022
