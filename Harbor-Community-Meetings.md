@@ -5,13 +5,28 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 --- TEMPLATE ---
+ 
+
+## 02/23/2022
+* [Orlin] - Welcome
+* [Abbie & Orlin] - Announcing Harbor SIG Docs!
+  * Intros & chat about the group goals
+  * Brief Harbor overview
+  * Docs tools and contributing
+    * Github, [Hugo](https://gohugo.io/getting-started/installing/) 
+    * [Website repo](https://github.com/goharbor/website)
+  * Good first issues and projects
+    * Localize Harbor interface - https://github.com/goharbor/harbor/issues/16321
+    * [Good first issues](https://github.com/goharbor/website/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+    * [Website issues](https://github.com/goharbor/website/issues?q=is%3Aissue+is%3Aopen+label%3Awebsite) - html, css, hugo related issues 
+* Release update 
+  * [Abbie] - Can we move 3/11 release date?
+
 ## 26/01/2022 [Recoding](https://www.youtube.com/watch?v=sbj9UXrFyjw&ab_channel=ProjectHarbor)
 * [Yan Wang] - Cosign integration demo
 * [Orlix] - Harbor 2.5 release - date and announcement - Feb 11th - feature completion, March 11th - Release date!
 * [Yan Wang] - Maintainers track KubeConEU'22
-* [Abbie] - Announcement of the Technical Writing Working Group - After Chinese New Year celebrations 
-
-
+* [Abbie] - Announcement of the Technical Writing Working Group - After Chinese New Year celebrations
 
 ## 01/12/2022
 
