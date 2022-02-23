@@ -18,7 +18,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   * Good first issues and projects
     * Localize Harbor interface - https://github.com/goharbor/harbor/issues/16321
     * [Good first issues](https://github.com/goharbor/website/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-    * [Website issues](https://github.com/goharbor/website/issues?q=is%3Aissue+is%3Aopen+label%3Awebsite) - html, css, hugo related issues 
+    * [Website issues](https://github.com/goharbor/website/labels/website-improvement) - html, css, hugo related issues 
 * Release update 
   * [Abbie] - Can we move 3/11 release date?
 
