@@ -1,7 +1,9 @@
 This doc holds the agendas for the Harbor SIG Docs meetings.
 
 
-### Next meeting 3/16 at 9am Eastern Time
+## Next meeting: 03/16/22
+
+## 03/16/22 Agenda
 
 * Welcome and introductions
 * Review [website repo](https://github.com/goharbor/website) and give overview of Harbor community
