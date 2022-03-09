@@ -8,6 +8,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
  
 ## 03/09/2022
 * [Chendu] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
+* [Orlix] - KubeCon EU Maintainers track accepted - please start prep - I can help if needed!
+* [Orlix] - 2.5 Release in 2 days?
 
 ## 02/23/2022
 * [Orlin] - Welcome
