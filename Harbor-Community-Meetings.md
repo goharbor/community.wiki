@@ -11,6 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - KubeCon EU Maintainers track accepted - please start prep - I can help if needed!
 * [Orlix] - 2.5 Release in 2 days?
 * [Abbie] - Next SIG Docs meeting: 3/16 at 8am et
+* [Orlix,Yan Wang] - Notary CVEs - https://nvd.nist.gov/vuln/detail/CVE-2022-23806 https://nvd.nist.gov/vuln/detail/CVE-2019-15562
 
 ## 02/23/2022
 * [Orlin] - Welcome
