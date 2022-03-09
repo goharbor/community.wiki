@@ -7,7 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 --- TEMPLATE ---
  
 ## 03/09/2022
-* [Chendu] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
+* [Yvonnex] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
 * [Orlix] - KubeCon EU Maintainers track accepted - please start prep - I can help if needed!
 * [Orlix] - 2.5 Release in 2 days?
 * [Abbie] - Next SIG Docs meeting: 3/16 at 8am et
