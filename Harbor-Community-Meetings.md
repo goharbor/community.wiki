@@ -6,6 +6,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 --- TEMPLATE ---
  
+## 03/09/2022
+* [Chendu] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
 
 ## 02/23/2022
 * [Orlin] - Welcome
