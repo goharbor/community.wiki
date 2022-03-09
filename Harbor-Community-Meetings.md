@@ -9,7 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## 03/09/2022
 * [Yvonnex] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
 * [Orlix] - KubeCon EU Maintainers track accepted - please start prep - I can help if needed!
-* [Orlix] - 2.5 Release in 2 days? - March 21!
+* [Orlix] - 2.5 Release in 2 days? - tentative March 21 - depends on Notary fix
 * [Abbie] - Next SIG Docs meeting: 3/16 at 8am et
 * [Orlix,Yan Wang] - Notary CVEs - https://nvd.nist.gov/vuln/detail/CVE-2022-23806 https://nvd.nist.gov/vuln/detail/CVE-2019-15562
 
