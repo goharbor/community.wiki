@@ -7,9 +7,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 --- TEMPLATE ---
 
 ## 03/23/2022
-* [Orlix] - KubeCon EU 22 - in-person kiosk for afternoons volunteers wanted
+* [Orlix] - KubeCon EU 22 - in-person kiosk for afternoons volunteers wanted - SWAG ?
 * [Orlix] - KubeCon EU 22 - virtual office hours - 10:30 - 11:15 CET, Wednesday, May 18, 2022
-* 
+* [Orlix] - maintainer to open PR for me here: https://github.com/cncf/foundation/blob/main/project-maintainers.csv
+
 
 ## 03/09/2022
 * [Yvonnex] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
