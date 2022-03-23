@@ -11,7 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - KubeCon EU 22 - virtual office hours - 10:30 - 11:15 CET, Wednesday, May 18, 2022
 * [Orlix] - maintainer to open PR for me in here: https://github.com/cncf/foundation/blob/main/project-maintainers.csv
 * [Orlix] - Roger Klorese as PM: https://github.com/goharbor/community/pull/191
-* [Orlix] - Update on Postgres alternatives - 
+* [Orlix] - Update on Postgres alternatives - please join channel WG : https://cloud-native.slack.com/archives/C037VBX8U57
 * [Orlix] - Inactive Maintainers
 * [Orlix] - Release date for v2.5 - TBA - due to CVEs ~end of March
 * [Stone] - Introduce the purge and forward audit log proposal [#190](https://github.com/goharbor/community/pull/190)
