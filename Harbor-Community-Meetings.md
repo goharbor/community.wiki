@@ -14,6 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Update on Postgres alternatives
 * [Orlix] - Inactive Maintainers
 * [Orlix] - Release date for v2.5
+* [Stone] - Introduce the purge and forward audit log proposal
 
 
 ## 03/09/2022
