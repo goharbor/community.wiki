@@ -14,7 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Update on Postgres alternatives
 * [Orlix] - Inactive Maintainers
 * [Orlix] - Release date for v2.5
-* [Stone] - Introduce the purge and forward audit log proposal
+* [Stone] - Introduce the purge and forward audit log proposal [#190](https://github.com/goharbor/community/pull/190)
 
 
 ## 03/09/2022
