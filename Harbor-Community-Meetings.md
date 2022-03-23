@@ -13,6 +13,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Roger Klorese as PM: https://github.com/goharbor/community/pull/191
 * [Orlix] - Update on Postgres alternatives
 * [Orlix] - Inactive Maintainers
+* [Orlix] - Release date for v2.5
 
 
 ## 03/09/2022
