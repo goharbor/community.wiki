@@ -16,7 +16,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Inactive Maintainers
 * [Orlix] - Release date for v2.5 - TBA - due to CVEs ~end of March
 * [Stone] - Introduce the purge and forward audit log proposal [#190](https://github.com/goharbor/community/pull/190)
-
+* [Orlix] - KubeCon NA 22 - Detroit - CfP is open through Friday May 27, 2022 at 11:59 PM PDT
 
 ## 03/09/2022
 * [Yvonnex] - Proposal 'Adapt Multiple Type of Database for Harbor' -- https://github.com/goharbor/community/pull/188
