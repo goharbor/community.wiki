@@ -10,6 +10,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - KubeCon EU 22 - in-person kiosk for afternoons volunteers wanted - SWAG ?
 * [Orlix] - KubeCon EU 22 - virtual office hours - 10:30 - 11:15 CET, Wednesday, May 18, 2022
 * [Orlix] - maintainer to open PR for me in here: https://github.com/cncf/foundation/blob/main/project-maintainers.csv (Tianon)
+  * https://github.com/cncf/foundation/pull/320 :+1:
 * [Orlix] - Roger Klorese as PM: https://github.com/goharbor/community/pull/191
 * [Orlix] - Update on Postgres alternatives - please join channel WG : https://cloud-native.slack.com/archives/C037VBX8U57
 * [Orlix] - Inactive Maintainers
