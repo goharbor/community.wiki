@@ -17,7 +17,14 @@ Agenda template
 --- 
 
 
-## Next meeting: 03/16/22
+## Next meeting: 03/30/22
+
+## 03/30/2022 Agenda
+* Welcome and introductions
+* new good first issues
+  * https://github.com/goharbor/website/issues/304
+  * https://github.com/goharbor/website/issues/303
+* Next meeting: 04/13/2022 
 
 ## 03/16/22 Agenda
 
