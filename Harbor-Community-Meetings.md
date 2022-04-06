@@ -13,8 +13,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
    - https://github.com/goharbor/harbor/issues/16001
    - https://github.com/goharbor/harbor/issues/16587
    - https://github.com/goharbor/harbor/issues/16525
-   - https://github.com/goharbor/harbor/issues/16525 - https://github.com/goharbor/community/pull/181
-   - https://github.com/goharbor/community/pull/181
+   - https://github.com/goharbor/community/pull/181 - https://github.com/goharbor/harbor/issues/16525
    - https://github.com/goharbor/harbor/issues/14987
    - https://github.com/goharbor/harbor/issues/16397
    - https://github.com/goharbor/community/pull/167
