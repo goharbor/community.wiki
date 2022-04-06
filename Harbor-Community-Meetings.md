@@ -5,7 +5,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## 04/06/2022
 * [Orlix] - Notary Depreciation discussion - https://github.com/goharbor/harbor/discussions/16612
-* [Orlix]
+* [Orlix] - to review for v2.6
    - https://github.com/goharbor/community/pull/159
    - https://github.com/goharbor/harbor/issues/15937
    - https://github.com/goharbor/community/pull/190
