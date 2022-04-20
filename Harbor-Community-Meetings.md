@@ -3,6 +3,16 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## 04/20/2022
+* [Orlix] - Thanks to Jiaolin for hosting this meeting, I'm sorry not able to join(maybe)!
+* [Orlix] - CNCF Maintainers survey
+* [Orlix] - stale GH action - https://github.com/goharbor/harbor/pull/16699
+* [Orlix] - New PR template is in place please try to use it properly
+* [Orlix] - Check labels and easy release notes - https://github.com/goharbor/harbor/pull/16634
+* [Orlix] - KubeCon NA open for CfP until 27 May - https://events.linuxfoundation.org/kubecon-cloudnativecon-north-
+america/program/cfp/#general-info - please coNsider submitting talk - I can help out! I will be there in person 95% :)
+
+
 ## 04/06/2022
 * [Orlix] - Notary Depreciation discussion - https://github.com/goharbor/harbor/discussions/16612
 * [Orlix] - to review for v2.6
