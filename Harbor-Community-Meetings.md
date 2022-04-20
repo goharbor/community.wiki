@@ -11,6 +11,18 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Check labels and easy release notes - https://github.com/goharbor/harbor/pull/16634
 * [Orlix] - KubeCon NA open for CfP until 27 May - https://events.linuxfoundation.org/kubecon-cloudnativecon-north-
 america/program/cfp/#general-info - please coNsider submitting talk - I can help out! I will be there in person 95% :)
+* [Jiaolin Yang] - Harbor [v2.5.0](https://github.com/goharbor/harbor/releases/tag/v2.5.0) was released on 04/11/2022.  Blog [Introducing Cosign in Harbor v2.5.0](https://goharbor.io/blog/cosign-2.5.0/)
+* [Jiaolin Yang] - v2.6 plan
+   - 2.6 timeline is tentatively below.  
+     * Target FC: 01 Jul 2022  
+     * Target RC1: 11 Jul 2022  
+     * Target RC2: 18 Jul 2022  
+     * Target GA: 25 Jul 2022  
+   - Majorly focus on  
+     * Performance Improvement - [15937](https://github.com/goharbor/harbor/issues/15937)
+     * Audit Log - [16721](https://github.com/goharbor/harbor/issues/16721)
+     * System Artifact - [16525](https://github.com/goharbor/harbor/issues/16525)
+     * Edge Registry investigation
 
 
 ## 04/06/2022
