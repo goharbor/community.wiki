@@ -11,7 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 - Orlix/Vadim - https://github.com/goharbor/harbor/pulls/SimonAlling
-
+ - https://github.com/goharbor/harbor/pull/16795
 ## 04/20/2022
 * [Orlix] - Thanks to Jiaolin for hosting this meeting, I'm sorry not able to join(maybe)!
 * [Orlix] - CNCF Maintainers survey
