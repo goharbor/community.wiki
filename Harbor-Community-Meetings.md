@@ -8,7 +8,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin Vasilev (VMware)
 - Márk Sági-Kazár (Cisco ETI)
 - Yan Wang (VMware)
-- dioguerra
+- Diogo Guerra
+- Max Xu
+- POOJAS
 ### Status Updates
 - Orlix - a bit changed plan for the community meeting
 
