@@ -7,14 +7,16 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Orlin Vasilev (VMware)
 - Márk Sági-Kazár (Cisco ETI)
+- Yan Wang (VMware)
+- dioguerra
 ### Status Updates
 - Orlix - a bit changed plan for the community meeting
 
 ### Discussion Topics
 - Orlix/Vadim - https://github.com/goharbor/harbor/pulls/SimonAlling
  - https://github.com/goharbor/harbor/pull/16795
-- Mark - https://github.com/goharbor/harbor-operator/issues/843
-- Mark/Orlix - Operator roadmap and release dates
+- Márk - https://github.com/goharbor/harbor-operator/issues/843
+- Márk/Orlix - Operator roadmap and release dates
 
 ## 04/20/2022
 * [Orlix] - Thanks to Jiaolin for hosting this meeting, I'm sorry not able to join(maybe)!
