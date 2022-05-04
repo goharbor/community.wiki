@@ -3,6 +3,15 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## May 4, 2022
+### Attendees
+- Orlin Vasilev (VMware)
+### Status Updates
+- Orlix - a bit changed plan for the community meeting
+
+### Discussion Topics
+- Orlix/Vadim - https://github.com/goharbor/harbor/pulls/SimonAlling
+
 ## 04/20/2022
 * [Orlix] - Thanks to Jiaolin for hosting this meeting, I'm sorry not able to join(maybe)!
 * [Orlix] - CNCF Maintainers survey
