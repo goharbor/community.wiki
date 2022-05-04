@@ -14,6 +14,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlix/Vadim - https://github.com/goharbor/harbor/pulls/SimonAlling
  - https://github.com/goharbor/harbor/pull/16795
 - Mark - https://github.com/goharbor/harbor-operator/issues/843
+- Mark/Orlix - Operator roadmap and release dates
+
 ## 04/20/2022
 * [Orlix] - Thanks to Jiaolin for hosting this meeting, I'm sorry not able to join(maybe)!
 * [Orlix] - CNCF Maintainers survey
