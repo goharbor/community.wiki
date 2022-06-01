@@ -8,6 +8,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin Vasilev (VMware)
 - Vadim 
 - Jiaolin (VMware)
+- Alexander Barth (Mercedes-Benz Group AG)
+
 ### Status Updates
 - 
 
