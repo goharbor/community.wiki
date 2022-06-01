@@ -14,6 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 - Harbor release 2.5.1
 - Recap KubeCon 
+- Labels (How many can we have?)
 - How to improve pull requests
 - Whats up with Zen Hub
 - Pull Requests review
