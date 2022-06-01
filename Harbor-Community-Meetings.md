@@ -18,6 +18,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - How to improve pull requests
 - Whats up with Zen Hub
 - Pull Requests review
+- Create a Deprecation Policy for Harbor - https://github.com/goharbor/harbor/issues/16607
 
 
 ## May 4, 2022
