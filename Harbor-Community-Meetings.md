@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Orlin Vasilev (VMware)
 - Vadim 
+- Jiaolin (VMware)
 ### Status Updates
 - 
 
