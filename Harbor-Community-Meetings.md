@@ -3,6 +3,21 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## June 1, 2022
+### Attendees
+- Orlin Vasilev (VMware)
+- Vadim 
+### Status Updates
+- 
+
+### Discussion Topics
+- Harbor release 2.5.1
+- Recap KubeCon 
+- How to improve pull requests
+- Whats up with Zen Hub
+- Pull Requests review
+
+
 ## May 4, 2022
 ### Attendees
 - Orlin Vasilev (VMware)
