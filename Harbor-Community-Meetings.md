@@ -4,6 +4,10 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## June 1, 2022
+### Discussion Topics
+* [Chenyu Zhang] - Demo cache layer
+
+## June 1, 2022
 ### Attendees
 - Orlin Vasilev (VMware)
 - Vadim 
