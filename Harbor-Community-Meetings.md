@@ -14,6 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - DaoJun Zhang
 - Manogna
 - Miner Yang
+- Yan Wang
 
 
 ## June 1, 2022
