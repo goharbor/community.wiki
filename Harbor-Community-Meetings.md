@@ -7,6 +7,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 * [Chenyu Zhang] - Demo cache layer
 
+### Attendees
+- Vadim 
+
+
 ## June 1, 2022
 ### Attendees
 - Orlin Vasilev (VMware)
