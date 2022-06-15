@@ -9,6 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 - Vadim 
+- Jiaolin
 
 
 ## June 1, 2022
