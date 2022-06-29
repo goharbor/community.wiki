@@ -5,6 +5,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## June 15, 2022
 ### Discussion Topics
+* [Jiaolin Yang] - Release status update. 2.5.2 and 2.6
+* [Daojun Zhang] - Demo cache layer
+
+### Attendees
+- Jiaolin (VMware)
+
+## June 15, 2022
+### Discussion Topics
 * [Chenyu Zhang] - Demo cache layer
 * Follow Up PR Review Process
 
