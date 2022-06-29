@@ -6,7 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## June 29, 2022
 ### Discussion Topics
 * [Jiaolin Yang] - Release status update. 2.5.2 and 2.6
-* [Daojun Zhang] - Demo cache layer
+* [Daojun Zhang] - Demo audito log rotation
 
 ### Attendees
 - Jiaolin (VMware)
