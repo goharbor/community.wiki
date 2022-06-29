@@ -14,6 +14,8 @@ How to improve and standerdize the deprecation policiy
 ### Attendees
 - Jiaolin (VMware)
 - Vadim Bauer
+- Shengwen Yu
+
 ## June 15, 2022
 ### Discussion Topics
 * [Chenyu Zhang] - Demo cache layer
