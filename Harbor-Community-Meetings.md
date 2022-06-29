@@ -5,15 +5,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## June 29, 2022
 ### Discussion Topics
-* [Jiaolin Yang] - Release status update. 2.5.2 and 2.6
+* [Jiaolin Yang] - Release status update. 2.5.2 and 2.6\
 Release Schedule of 2.6 shifted to a few days maybe on week. Next relase is in august.
 * [Daojun Zhang] - Demo audit log rotation
-* [Vadim Bauer on behalf of Roger Klorese] - Deprecation Policy
+* [Vadim Bauer on behalf of Roger Klorese] - Deprecation Policy\
 How to improve and standerdize the deprecation policiy  
 
 ### Attendees
 - Jiaolin (VMware)
-
+- Vadim Bauer
 ## June 15, 2022
 ### Discussion Topics
 * [Chenyu Zhang] - Demo cache layer
