@@ -9,7 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 Release Schedule of 2.6 shifted to a few days maybe one week. Probably in earlier August.
 * [Daojun Zhang] - Demo audit log rotation
 * [Vadim Bauer on behalf of Roger Klorese] - Deprecation Policy\
-How to improve and standerdize the deprecation policiy  
+How to improve and standerdize the deprecation policiy See: [issues/16607](https://github.com/goharbor/harbor/issues/16607) and community [proposal/193](https://github.com/goharbor/community/pull/193)
 
 ### Attendees
 - Jiaolin (VMware)
