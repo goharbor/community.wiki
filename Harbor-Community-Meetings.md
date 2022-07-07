@@ -3,6 +3,13 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## July 13, 2022
+### Discussion Topics
+* [Vadim Bauer] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider.
+
+
+### Attendees
+
 ## June 29, 2022
 ### Discussion Topics
 * [Jiaolin Yang] - Release status update. 2.5.2 and 2.6\
@@ -15,6 +22,7 @@ How to improve and standerdize the deprecation policiy See: [issues/16607](https
 - Jiaolin (VMware)
 - Vadim Bauer
 - Shengwen Yu
+
 
 ## June 15, 2022
 ### Discussion Topics
