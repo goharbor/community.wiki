@@ -4,6 +4,9 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## July 13, 2022
+### Attendees
+- Orlix - VMware
+
 ### Discussion Topics
 * [Vadim Bauer] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
 * [James Hewitt] - I'd like to know if other people see a need for sparse manifest support (being able to mirror a partial set of platforms using image indexes, without modifying the index). https://github.com/goharbor/harbor/issues/16876
@@ -13,8 +16,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Maintainers attention on the repository
 * [Orlix] - Stale Issues and PRs - reduced by 30% 
 
-### Attendees
-- Orlix - VMware
+---
 
 ## June 29, 2022
 ### Discussion Topics
