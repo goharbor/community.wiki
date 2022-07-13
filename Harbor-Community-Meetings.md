@@ -16,7 +16,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Maintainers attention on the repository
 * [Orlix] - Stale Issues and PRs - reduced by 30% 
 
+
 ---
+
 
 ## June 29, 2022
 ### Discussion Topics
