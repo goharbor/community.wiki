@@ -14,6 +14,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - Maintainers attention on the repository
 * [Vadim] - Cleanup branches
 * [Orlix] - Stale Issues and PRs - reduced by 30% 
+* [Yan Wang] - Release 2.6 delays to mid august
+
 ### Attendees
 - Vadim Bauer
 - Orlin Vasilev (VMware)
