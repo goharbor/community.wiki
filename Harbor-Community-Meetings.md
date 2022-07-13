@@ -4,9 +4,6 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## July 13, 2022
-### Attendees
-- Orlix - VMware
-- James Hewitt - IBM
 
 ### Discussion Topics
 * [Vadim Bauer] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
@@ -19,6 +16,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Vadim Bauer
 - Orlin Vasilev (VMware)
+- James Hewitt - IBM
 
 ---
 
