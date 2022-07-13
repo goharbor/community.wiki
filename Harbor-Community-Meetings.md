@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## July 13, 2022
 ### Attendees
 - Orlix - VMware
+- James Hewitt - IBM
 
 ### Discussion Topics
 * [Vadim Bauer] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
