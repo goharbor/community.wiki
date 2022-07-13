@@ -8,6 +8,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Vadim Bauer] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
 * [James Hewitt] - I'd like to know if other people see a need for sparse manifest support (being able to mirror a partial set of platforms using image indexes, without modifying the index). https://github.com/goharbor/harbor/issues/16876
 * [Orlix] - https://github.com/goharbor/community/blob/main/proposals/feature-lifecycle-and-deprecation - please take a look and be aware of the process 
+* [Orlix] - release 2.5.2->2.5.3
+* [Orlix] - KubeCon talks
+* [Orlix] - Maintainers attention on the repository
+* [Orlix] - Stale Issues and PRs - reduced by 30% 
 
 ### Attendees
 - Orlix - VMware
