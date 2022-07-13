@@ -16,7 +16,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - KubeCon talks
 * [Orlix] - Maintainers attention on the repository
 * [Orlix] - Stale Issues and PRs - reduced by 30% 
-
+### Attendees
+- Vadim Bauer
+- Orlin
 
 ---
 
