@@ -11,9 +11,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - https://github.com/goharbor/community/blob/main/proposals/feature-lifecycle-and-deprecation - please take a look and be aware of the process 
 * [Orlix] - Release 2.6 delayed to mid august
 * [Orlix] - Offline until September 15th!!! Vadim will lead the meetings or someone from Beijing team! :) THANK YOU!
+* [Prahalad - CSV Export of CVEs from Harbor
 
 ### Attendees
 - Orlin Vasilev (VMware)
+- Prahalad Deshpande (VMware)
 
 ---
 
