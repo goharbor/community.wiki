@@ -17,6 +17,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Orlin Vasilev (VMware)
 - Prahalad Deshpande (VMware)
+- Jiaolin Yang (VMware)
 
 ---
 
