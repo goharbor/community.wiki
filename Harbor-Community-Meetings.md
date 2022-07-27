@@ -9,9 +9,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Vadim Bauer/Orlix] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
  - Update - it's under our org now: https://github.com/goharbor/terraform-provider-harbor
 * [Orlix] - https://github.com/goharbor/community/blob/main/proposals/feature-lifecycle-and-deprecation - please take a look and be aware of the process 
-* [Orlix] - Release 2.6 delayed to mid august
-* [Orlix] - Offline until September 15th!!! Vadim will lead the meetings or someone from Beijing team! :) THANK YOU!
+* [Orlix] - Release 2.6 delayed to 15th August - Invite Community to be part of the release!!
+* [Orlix/Prahalad/Yan Wang] - Blog for 2.6 Blog CVEs/Cache - google docs for release LINK
 * [Prahalad] - CSV Export of CVEs from Harbor
+* [Orlix] - Offline until September 15th!!! Vadim will lead the meetings or someone from Beijing team! :) THANK YOU!
 
 ### Attendees
 - Orlin Vasilev (VMware)
