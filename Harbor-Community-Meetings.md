@@ -3,6 +3,20 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## July 27, 2022
+
+### Discussion Topics
+* [Vadim Bauer/Orlix] - The team/org behind the [Harbor Terrafrom Provider](https://github.com/BESTSELLER/terraform-provider-harbor) is looking for someone to take over the ownership of this provider. Who from the community is interested?
+ - Update - it's under our org now: https://github.com/goharbor/terraform-provider-harbor
+* [Orlix] - https://github.com/goharbor/community/blob/main/proposals/feature-lifecycle-and-deprecation - please take a look and be aware of the process 
+* [Orlix] - Release 2.6 delayed to mid august
+
+### Attendees
+- Orlin Vasilev (VMware)
+
+---
+
+
 ## July 13, 2022
 
 ### Discussion Topics
