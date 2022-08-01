@@ -14,7 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Prahalad] - CSV Export of CVEs from Harbor
 * [Orlix] - Offline until September 15th!!! Vadim will lead the meetings or someone from Beijing team! :) THANK YOU!
 * [Jiaolin] - Chart museum depreciation - https://github.com/goharbor/harbor/discussions/15057 add dates into the discussion and link to tool https://github.com/goharbor/harbor/tree/main/tools/migrate_chart (sync with Roger)
-* [Orlix] - deprecation - policy and wiki into the release notes
+* [Orlix] - deprecation - policy and wiki into the release notes - updated: not available at the moment!
 
 ### Attendees
 - Orlin Vasilev (VMware)
