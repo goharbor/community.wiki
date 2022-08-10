@@ -3,6 +3,16 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## August 10, 2022
+
+### Discussion Topics
+* [Jiaolin] - v2.6 status
+* [Jiaolin] - Vote for Chart museum deprecation - https://github.com/goharbor/harbor/discussions/15057 and Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
+
+### Attendees
+- Jiaolin Yang (VMware)
+
+---
 ## July 27, 2022
 
 ### Discussion Topics
