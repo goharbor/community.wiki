@@ -11,6 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 - Jiaolin Yang (VMware)
+- James Hewitt (IBM)
 
 ---
 ## July 27, 2022
