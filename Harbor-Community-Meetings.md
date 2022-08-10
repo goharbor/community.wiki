@@ -6,7 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## August 10, 2022
 
 ### Discussion Topics
-* [Jiaolin] - v2.6 status
+* [Jiaolin] - v2.6 Status - Release 15th august.
 * [Jiaolin] - Vote for Chartmuseum component deprecation - https://github.com/goharbor/harbor/discussions/15057 and Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
 
 ### Attendees
