@@ -10,6 +10,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Jiaolin] - Vote for Chartmuseum component deprecation - https://github.com/goharbor/harbor/discussions/15057 
 * [Jiaolin] - Vote for Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
 * [Jiaolin] - KubeCon + CloudNativeCon - in person Kiosk,  TBD by friday in person or virtual Maintainer track 
+* [Vadim] - Security Audit Results
 
 ### Attendees
 - Jiaolin Yang (VMware)
