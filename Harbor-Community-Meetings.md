@@ -7,7 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## August 24, 2022
 
 ### Discussion Topics
-* [Jiaolin] - v2.6 Status - 
+* [Jiaolin] - v2.6 Status - Delay, because of CVE in one of the base images. New release date kalendar week 35. 
 * [Jiaolin] - Result Vote for Chartmuseum component deprecation - https://github.com/goharbor/harbor/discussions/15057 
 * [Jiaolin] - Result  for Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
 * [Jiaolin] - KubeCon 
