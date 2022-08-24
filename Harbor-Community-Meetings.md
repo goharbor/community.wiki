@@ -17,6 +17,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Vadim Bauer (8gears container registry)
 - Jiaolin Yang (VMware)
+- Rafaela Soares (KICS)
+
 ## August 10, 2022
 
 ### Discussion Topics
