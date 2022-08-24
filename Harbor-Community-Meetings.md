@@ -10,7 +10,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Jiaolin] - v2.6 Status - Delay, because of CVE in one of the base images. New release date kalendar week 35. 
 * [Jiaolin] - [Result](https://github.com/goharbor/harbor/discussions/15057#discussioncomment-3400200) of Chartmuseum deprecation vote. A majority of Harbor maintainers have voted to deprecate the Chartmuseum feature in the 2.6.0
 * [Jiaolin] - Result  for Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
-* [Jiaolin] - KubeCon 
+* [Jiaolin] - KubeCon
+* [Rafaela] - KICS scanner adapter
 
 
 ### Attendees
