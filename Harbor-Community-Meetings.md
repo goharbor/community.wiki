@@ -3,6 +3,18 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+
+## August 24, 2022
+
+### Discussion Topics
+* [Jiaolin] - v2.6 Status - 
+* [Jiaolin] - Vote for Chartmuseum component deprecation - https://github.com/goharbor/harbor/discussions/15057 
+* [Jiaolin] - Vote for Notary v1 deprecation https://github.com/goharbor/harbor/discussions/16612
+* [Jiaolin] - KubeCon + CloudNativeCon - in person Kiosk,  TBD by friday in person or virtual Maintainer track 
+* [Vadim] - Security Audit Results
+
+### Attendees
+- Vadim Bauer (8gears container registry)
 ## August 10, 2022
 
 ### Discussion Topics
