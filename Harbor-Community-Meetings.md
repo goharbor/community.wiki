@@ -11,7 +11,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Jiaolin] - [Result](https://github.com/goharbor/harbor/discussions/15057#discussioncomment-3400200) of Chartmuseum deprecation vote. A majority of Harbor maintainers have voted to deprecate the Chartmuseum feature in the 2.6.0
 * [Jiaolin] - [Result](https://github.com/goharbor/harbor/discussions/16612#discussioncomment-3400189) for Notary v1 deprecation Vote. A majority of Harbor maintainers have voted to deprecate the Notary feature in the 2.6.0
 * [Vadim] - Harbor at KubeCon: Maintainer Track is virtual, Kiosk at Kubecon, Virtual Office Hour. 
-* [Rafaela] - KICS scanner adapter
+* [Rafaela] - [KICS](https://github.com/Checkmarx/kics) scanner adapter - Questions regarding integration with Harbor
 
 
 ### Attendees
