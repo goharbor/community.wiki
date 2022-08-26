@@ -4,6 +4,15 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+## September 7, 2022
+
+### Discussion Topics
+* [Prahalad Deshpande](https://app.slack.com/team/URAHD19ME) - A walkthrouh on devloping Harbor with GitPod.
+
+
+### Attendees
+* [Prahalad Deshpande]
+
 ## August 24, 2022
 
 ### Discussion Topics
