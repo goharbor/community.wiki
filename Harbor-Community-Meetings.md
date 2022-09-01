@@ -8,10 +8,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 * [Prahalad Deshpande](https://app.slack.com/team/URAHD19ME) - A walkthrouh on devloping Harbor with GitPod.
-
+* [Pratik Raj](https://github.com/rajpratik71) - DIscussion on https://github.com/goharbor/harbor/pull/16969
 
 ### Attendees
 * [Prahalad Deshpande]
+* [Pratik Raj](https://github.com/rajpratik71)
 
 ## August 24, 2022
 
