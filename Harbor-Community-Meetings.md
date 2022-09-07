@@ -21,6 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Prahalad Deshpande]
 * [Pratik Raj](https://github.com/rajpratik71)
+* Vadim Bauer (8gears container registry)
 
 ## August 24, 2022
 
