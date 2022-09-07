@@ -7,6 +7,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## September 7, 2022
 
 ### Discussion Topics
+* [Jiaolin] Harbor [v2.6.0](https://github.com/goharbor/harbor/releases/tag/v2.6.0) was released on 08/29/2022. 
+* [Jiaolin] - v2.7 plan
+   - 2.7 timeline is tentatively below.  
+     * Target FC: 07 Nov 2022  
+     * Target RC1: 21 Nov 2022  
+     * Target RC2: 05 Dec 2022  
+     * Target GA: 12 Dec 2022  
+   - Check the list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.7.0)
 * [Prahalad Deshpande](https://app.slack.com/team/URAHD19ME) - A walkthrouh on devloping Harbor with GitPod.
 * [Pratik Raj](https://github.com/rajpratik71) - DIscussion on https://github.com/goharbor/harbor/pull/16969
 
