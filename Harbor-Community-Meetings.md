@@ -7,7 +7,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 * [Chenyu] Proposal - [Replication copy by chunk](https://github.com/goharbor/community/pull/202)
-* [Orlix] - KubeCon -
+* [Orlix] - KubeCon
+ - 2.5 Cosign
+ - 2.6 Cache Layer - https://github.com/goharbor/perf/wiki/Cache-layer
+ - 2.6 CVE Export - blog post info
+
 
 ### Attendees
 * Orlin Vasilev - VMware
