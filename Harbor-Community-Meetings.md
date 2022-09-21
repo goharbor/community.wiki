@@ -9,7 +9,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Chenyu] Proposal - [Replication copy by chunk](https://github.com/goharbor/community/pull/202)
 
 ### Attendees
-
+Orlin Vasilev - VMware
+Chenyu Zhang - VMware
+Jiaoling Yang - VMware
+Miner Yang - VMware
+Shengwen Yu - VMware
+Yan Wang - VMware
 ## September 7, 2022
 
 ### Discussion Topics
