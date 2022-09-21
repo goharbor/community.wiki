@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 * [Chenyu] Proposal - [Replication copy by chunk](https://github.com/goharbor/community/pull/202)
+* [Orlix] - KubeCon -
 
 ### Attendees
 * Orlin Vasilev - VMware
