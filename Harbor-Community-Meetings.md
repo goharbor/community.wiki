@@ -8,9 +8,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 * [Chenyu] Proposal - [Replication copy by chunk](https://github.com/goharbor/community/pull/202)
 * [Orlix] - KubeCon
-* * 2.5 Cosign
-* * 2.6 Cache Layer - https://github.com/goharbor/perf/wiki/Cache-layer
-* * 2.6 CVE Export - blog post info
+   * 2.5 Cosign
+   * 2.6 Cache Layer - https://github.com/goharbor/perf/wiki/Cache-layer
+   * 2.6 CVE Export - blog post info
 * [Jiaolin] - China National day - Oct 1-7
 
 ### Attendees
