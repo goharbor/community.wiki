@@ -5,7 +5,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## October 19, 2022
 ### Attendees
-* Orlin Vasilev - VMware
+* [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Shengwen Yu - VMware
 * David Caro - Wikimedia Foundation
 * Shrikanth ND - MBRDI
