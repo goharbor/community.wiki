@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## October 19, 2022
 ### Attendees
 * Orlin Vasilev - VMware
+* Shengwen Yu - VMware
 
 ### Updates
 * Orlix - KubeCon NA22 - Harbor on keynote project update
