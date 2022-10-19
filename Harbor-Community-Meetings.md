@@ -3,6 +3,22 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## October 19, 2022
+### Attendees
+* Orlin Vasilev - VMware
+
+### Updates
+* [Orlix - KubeCon NA22 - Harbor on keynote project update
+* Orlix - Hacktoberfest
+### Discussion Topics
+* [Orlix] - KubeCon Europe 2023 - CFP Closes: 11:59 PM Pacific Standard Time (PST), Friday, 18 November 2022 
+  https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/ 
+* [Orlix] - 30 min dedicated time every Monday to review PRs(Contributors engagement)
+
+
+## October 5, 2022
+China Holiday
+
 ## September 21, 2022
 
 ### Discussion Topics
