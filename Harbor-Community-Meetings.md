@@ -19,7 +19,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlix] - KubeCon Europe 2023 - CFP Closes: 11:59 PM Pacific Standard Time (PST), Friday, 18 November 2022 
   https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/ 
 * [Orlix] - 30 min dedicated time every Monday to review PRs(Contributors engagement)
-
+* Orlix - https://github.com/goharbor/harbor/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+apptainer
+* Orlix - watch maintainers channel
 
 ## October 5, 2022
 China Holiday
