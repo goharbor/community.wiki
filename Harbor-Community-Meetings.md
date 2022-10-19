@@ -10,6 +10,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Updates
 * Orlix - KubeCon NA22 - Harbor on keynote project update
 * Orlix - Hacktoberfest
+* Chenyu - Demo for replication chunk
 
 ### Discussion Topics
 * [Orlix] - KubeCon Europe 2023 - CFP Closes: 11:59 PM Pacific Standard Time (PST), Friday, 18 November 2022 
