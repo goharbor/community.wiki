@@ -8,6 +8,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Orlin Vasilev - VMware
 * Shengwen Yu - VMware
 * David Caro - Wikimedia Foundation
+* Shrikanth ND - MBRDI
 
 ### Updates
 * Orlix - KubeCon NA22 - Harbor on keynote project update
