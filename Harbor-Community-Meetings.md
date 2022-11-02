@@ -19,6 +19,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Orlix - OVHCloud maintainers
 * Orlix - KubeCon CfP :)
 * Orlix - Maintainers meetup on Monday for PRs review
+* Orlix - jfrog support for proxy
 ### Discussion Topics
 * Vadim - Semantic Versioning of Harbor
 
