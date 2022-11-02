@@ -7,7 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Jiaolin Yang - VMware
-* Vadim Bauer - [8gears](https://container-registry.com/)
+* Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 
 ### Updates
 * Jiaolin - v2.7 release delayed. Revised Date:
