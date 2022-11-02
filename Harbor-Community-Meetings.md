@@ -16,7 +16,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target RC2: 12 Dec 2022  
      * Target GA: 19 Dec 2022  
 * Shijun Sun - Remove the Harbor email configuration
-
+* Orlix - OVHCloud maintainers
+* Orlix - KubeCon CfP :)
+* Orlix - Maintainers meetup on Monday for PRs review
 ### Discussion Topics
 * Vadim - Semantic Versioning of Harbor
 
