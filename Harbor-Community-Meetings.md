@@ -14,7 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target RC1: 05 Dec 2022  
      * Target RC2: 12 Dec 2022  
      * Target GA: 19 Dec 2022  
-* Shijun - Remove the Harbor email configuration
+* Shijun Sun - Remove the Harbor email configuration
 
 ## October 19, 2022
 ### Attendees
