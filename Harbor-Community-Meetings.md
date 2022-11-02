@@ -18,7 +18,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Shijun Sun - Remove the Harbor email configuration
 
 ### Discussion Topics
-* SemVer
+* Vadim - Semantic Versioning of Harbor
 
 
 ## October 19, 2022
