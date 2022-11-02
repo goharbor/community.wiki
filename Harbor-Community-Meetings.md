@@ -17,6 +17,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target GA: 19 Dec 2022  
 * Shijun Sun - Remove the Harbor email configuration
 * Orlix - OVHCloud maintainers
+* Orlix - Github Enterprise subscription
 
 ### Discussion Topics
 * Vadim - Semantic Versioning of Harbor
