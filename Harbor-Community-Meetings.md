@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Jiaolin Yang - VMware
+* Vadim Bauer - [8gears](https://container-registry.com/)
 
 ### Updates
 * Jiaolin - v2.7 release delayed. Revised Date:
@@ -15,6 +16,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target RC2: 12 Dec 2022  
      * Target GA: 19 Dec 2022  
 * Shijun Sun - Remove the Harbor email configuration
+
+### Discussion Topics
+* SemVer
+
 
 ## October 19, 2022
 ### Attendees
