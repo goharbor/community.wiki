@@ -17,12 +17,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target GA: 19 Dec 2022  
 * Shijun Sun - Remove the Harbor email configuration
 * Orlix - OVHCloud maintainers
+
+### Discussion Topics
+* Vadim - Semantic Versioning of Harbor
 * Orlix - KubeCon CfP :)
 * Orlix - Maintainers meetup on Monday for PRs review
 * Orlix - jfrog support for proxy
-### Discussion Topics
-* Vadim - Semantic Versioning of Harbor
-
 
 ## October 19, 2022
 ### Attendees
