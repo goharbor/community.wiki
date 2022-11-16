@@ -13,7 +13,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 
-* Marcel - Harbor operator backups 
+* Marcel - Harbor operator backups (changes, maintainership, ...)
+* Marcel - Managing harbor configuration itself through an operator
 
 ## November 02, 2022
 ### Attendees
