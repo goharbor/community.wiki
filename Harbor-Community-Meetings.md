@@ -8,6 +8,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Stone - Job Service Dashboard
 * William Young - EngineerBetter
+* Marcel Müller - Giant Swarm
 
 ### Updates
 * Orlix - auto-assignees for PRs in main repo
