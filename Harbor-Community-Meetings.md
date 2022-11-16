@@ -6,7 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## November 16, 2022
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
-
+* Stone - Job Service Dashboard
 
 ### Updates
 * Orlix - auto-assignees for PRs in main repo
