@@ -11,6 +11,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Updates
 * Orlix - auto-assignees for PRs in main repo
 
+### Discussion Topics
+
+* Marcel - Harbor operator backups 
 
 ## November 02, 2022
 ### Attendees
