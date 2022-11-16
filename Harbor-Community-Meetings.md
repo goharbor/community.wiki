@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Stone - Job Service Dashboard
+* William Young - EngineerBetter
 
 ### Updates
 * Orlix - auto-assignees for PRs in main repo
