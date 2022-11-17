@@ -6,13 +6,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## November 16, 2022
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
-* Stone - Job Service Dashboard
+* Stone - Vmware
 * William Young - EngineerBetter
 * Marcel Müller - Giant Swarm
 
 ### Updates
 * Orlix - auto-assignees for PRs in main repo
-
+* Stone - Job Service Dashboard 
 ### Discussion Topics
 
 * Marcel - Harbor operator backups (changes, maintainership, ...)
