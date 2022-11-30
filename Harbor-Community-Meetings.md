@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## November 30, 2022
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
+* Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 
 ### Updates
 
@@ -14,6 +15,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ## November 16, 2022
+[View Recording on YouTube](https://youtu.be/g0Qytvz0Me0) 
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Stone - Vmware
