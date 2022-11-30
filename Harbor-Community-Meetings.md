@@ -7,6 +7,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
+* Marcel Müller - Giant Swarm
 
 ### Updates
 
