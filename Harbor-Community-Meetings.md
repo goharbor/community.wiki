@@ -12,7 +12,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 
-* Harbor v2.7 release updates
+* Harbor v2.7 release updates -- GA 12/19/2022
 
 
 ### Discussion Topics
