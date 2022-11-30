@@ -17,7 +17,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 
-* Community Process for Feedback - Orlin
+* Community Process for Feedback - Orlin - https://github.com/goharbor/harbor/issues/17882
 * Presentation of Harbor Satellite, the Harbor edge container registry – Vadim 
 
 ## November 16, 2022
