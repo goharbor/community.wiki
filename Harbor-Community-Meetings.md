@@ -19,7 +19,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 
 * Community Process for Feedback - Orlin - https://github.com/goharbor/harbor/issues/17882
-* Presentation of Harbor Satellite, the Harbor edge container registry – Vadim 
+* Presentation of Harbor Satellite, the Harbor edge container registry – Vadim
+* Add Marcel Mueller as Maintainer for harbor-operator - with the support of Giant Swarm - https://github.com/goharbor/harbor-operator/pull/990
 
 ## November 16, 2022
 [View Recording on YouTube](https://youtu.be/g0Qytvz0Me0) 
