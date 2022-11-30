@@ -5,7 +5,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## November 30, 2022
 ### Attendees
-* [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
+* Orlix [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 * Marcel Müller - Giant Swarm
 * [Yan Wang](https://github.com/wy65701436) - VMware
@@ -18,9 +18,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 
-* Community Process for Feedback - Orlin - https://github.com/goharbor/harbor/issues/17882
+* Community Process for Feedback - https://github.com/goharbor/harbor/issues/17882 - Orlix
 * Presentation of Harbor Satellite, the Harbor edge container registry – Vadim
-* Add Marcel Mueller as Maintainer for harbor-operator - with the support of Giant Swarm - https://github.com/goharbor/harbor-operator/pull/990
+* Add Marcel Mueller as Maintainer for harbor-operator - with the support of Giant Swarm - https://github.com/goharbor/harbor-operator/pull/990 - Orlix
+- KubeCon Europe 2023 - Orlix - Harbor Maintainers track until Jan 27th 2023 -https://docs.google.com/document/d/15rgxA8kJvtQYDwfl9mDRCC_gkoFsMSyKoqPdZtusjRI/edit?usp=sharing CfP document - aiming for in-person :) - Orlix
+- KubeCon Europe 2023 - In person kiosk - drop a line to Orlix if you want to be part of it - it SUPER great! - Orlix
 
 ## November 16, 2022
 [View Recording on YouTube](https://youtu.be/g0Qytvz0Me0) 
