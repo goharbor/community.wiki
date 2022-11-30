@@ -9,6 +9,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 * Marcel Müller - Giant Swarm
 * [Yan Wang](https://github.com/wy65701436) - VMware
+* [David Caro](https://github.com/david-caro) - Wikimedia Foundation
 
 ### Updates
 
