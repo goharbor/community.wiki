@@ -8,8 +8,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
 * Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 * Marcel Müller - Giant Swarm
+* [Yan Wang](https://github.com/wy65701436) - VMware
 
 ### Updates
+
+* Harbor v2.7 release updates
 
 
 ### Discussion Topics
