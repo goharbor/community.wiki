@@ -10,7 +10,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 
+
 ### Discussion Topics
+
+* Community Process for Feedback - Orlin
 
 
 
