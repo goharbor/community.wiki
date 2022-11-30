@@ -15,8 +15,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 
 * Community Process for Feedback - Orlin
-
-
+* Presentation of Harbor Satellite, the Harbor edge container registry – Vadim 
 
 ## November 16, 2022
 [View Recording on YouTube](https://youtu.be/g0Qytvz0Me0) 
