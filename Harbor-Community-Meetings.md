@@ -6,6 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## December 14, 2022
 ### Attendees
 * Orlix [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
+* Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 
 ### Updates
 * Orlix - Blog for 2.7 in the oven
