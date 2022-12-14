@@ -13,7 +13,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Orlix - next community meeting on 28th we skip? :)
 
 ### Discussion Topics
-* Intro Sören
+* Intro of Sören from fastleansmart.com
 
 
 
