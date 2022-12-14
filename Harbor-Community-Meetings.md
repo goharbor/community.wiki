@@ -14,7 +14,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 * Intro of Sören from fastleansmart.com
-* Terraform Provider Release to [Terraform Registry](https://registry.terraform.io/) 
+* Florian/Vadim - Terraform Provider Release to [Terraform Registry](https://registry.terraform.io/) 
 
 
 
