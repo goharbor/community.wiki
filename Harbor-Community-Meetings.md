@@ -3,6 +3,24 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## January 11, 2023
+
+### Attendees
+* 
+
+
+### Updates
+* 
+
+
+### Discussion Topics
+* Since 2.6 Harbor isn't working in full HA mode, as there are hard dependencies on volumes in job service. See [#1320](https://github.com/goharbor/harbor-helm/issues/1320). Discussion and decision on how to regain full HA for Harbor 2.8!
+* 
+
+## December 28, 2022 
+Skipped because of holiday season
+
+
 ## December 14, 2022
 ### Attendees
 * Orlix [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware
