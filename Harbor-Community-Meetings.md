@@ -22,7 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target RC2: 10 Apr 2023  
      * Target GA: 17 Apr 2023  
    - Major items proposed:
-     * Adopt distribution spec v1.1.0
+     * Adopt OCI spec v1.1.0
      * Job service dashboard phase 2
      * Cloud Event integration
    - The initial 2.8 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.8.0)
