@@ -22,7 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Target RC2: 10 Apr 2023  
      * Target GA: 17 Apr 2023  
    - Major items proposed:
-     * Adopt OCI spec v1.1.0 - Yan Wang - The release of the OCI 1.1 specifications is planned for February 2023. - Risk!
+     * Adopt OCI spec v1.1.0 - Yan Wang - The release of the OCI 1.1 specifications is planned for February 2023. - possible risk!
      * Job service dashboard phase 2
      * Cloud Event integration
    - The initial 2.8 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.8.0)
