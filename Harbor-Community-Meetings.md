@@ -28,7 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
    - The initial 2.8 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.8.0)
    - The 2.8 candidate list [here](https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.8.0+)
 
-* Maintainers from BJ will not be available during Chinese New Year Holiday (21 Jan - 27 Jan).
+* Maintainers from BJ will not be available during Chinese New Year Holiday (21 Jan - 27 Jan). - Orlix - Message in the channel!
 
 
 ### Discussion Topics
