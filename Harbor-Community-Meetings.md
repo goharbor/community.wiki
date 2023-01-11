@@ -6,7 +6,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## January 11, 2023
 
 ### Attendees
-* 
+* Jiaolin Yang - VMware
 
 
 ### Updates
