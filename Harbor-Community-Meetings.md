@@ -24,6 +24,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
      * Cloud Event integration
    - The initial list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.8.0)
 
+* Maintainers from BJ will not be available during Chinese New Year Holiday (21 Jan - 27 Jan).
+
 
 ### Discussion Topics
 * Since 2.6 Harbor isn't working in full HA mode, as there are hard dependencies on volumes in job service. See [#1320](https://github.com/goharbor/harbor-helm/issues/1320). Discussion and decision on how to regain full HA for Harbor 2.8!
