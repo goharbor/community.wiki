@@ -35,6 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Since 2.6 Harbor isn't working in full HA mode, as there are hard dependencies on volumes in job service. See [#1320](https://github.com/goharbor/harbor-helm/issues/1320). Discussion and decision on how to regain full HA for Harbor 2.8!
 * KubeCon Europe 2023 - Maintainers track - https://docs.google.com/document/d/1FXqi4n88Bv6ziTxPx8yVo8h3N7Ivlb5QG3I4l0wGhnE/edit
 * VMware enlightning - https://tanzu.vmware.com/developer/tv/enlightning/29/ 
+* ChartMuseum Replication - Replication of Helm Charts from ChartMuseum, see [discussion](https://github.com/goharbor/harbor/discussions/15057).
 
 ## December 28, 2022 
 Skipped because of holiday season
