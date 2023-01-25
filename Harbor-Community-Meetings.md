@@ -24,6 +24,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Orlix - VMware
 * Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 
+### Updates
+* Most people in China are on holiday.
 
 ### Discussion Topics
 
