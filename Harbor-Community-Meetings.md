@@ -22,13 +22,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * @OrlinVasilev - VMware
-* 
+* @slushysnowman - NS
 
 ### Updates
 
 
 ### Discussion Topics
 - Orlix - https://github.com/goharbor/community/pull/124 - System Wide Enable / disable anonymous access
+- slushysnowman - https://github.com/goharbor/community/pull/212 - Modify how scan all functionality works
 
 
 ## January 25, 2023
