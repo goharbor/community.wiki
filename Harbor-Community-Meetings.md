@@ -31,9 +31,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 - Orlix - https://github.com/goharbor/community/pull/124 - System Wide Enable / disable anonymous access
+- Orlix - Roger no longer with our team :(
+- Orlix - KubeCon
+  - Maintainers talk accepted
+  - All other talks rejected
+  - we will have kiosk and project meeting
 - slushysnowman - https://github.com/goharbor/community/pull/212 - Modify how scan all functionality works
+  - Yan Wang to share some info about DB optimisation
 - @lengrongfu - https://github.com/goharbor/harbor/pull/17392 - eat: Optimize quota checking when pushing images
-
+- Orlin - Book - https://link.springer.com/book/10.1007/978-981-19-2727-0
 ## January 25, 2023
 
 ### Attendees
