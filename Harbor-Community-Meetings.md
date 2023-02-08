@@ -42,6 +42,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - @lengrongfu - https://github.com/goharbor/harbor/pull/17392 - eat: Optimize quota checking when pushing images
 - Orlix - Book - https://link.springer.com/book/10.1007/978-981-19-2727-0
 - Orlix - https://github.com/goharbor/harbor/pull/18127
+- Jiaolin - 2.8 reached the planned milestone Feature Freeze: 06 Feb 2023, New feature requests will not be added into 2.8 and will be evaluated for future releases.
+
 ## January 25, 2023
 
 ### Attendees
