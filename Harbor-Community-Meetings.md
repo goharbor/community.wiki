@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 - Orlix - https://github.com/goharbor/community/pull/124 - System Wide Enable / disable anonymous access
+- Orlix/Vadim/Yan - https://github.com/cncf/mentoring/tree/main/lfx-mentorship/2023/01-Mar-May#harbor
 - Orlix - Roger no longer with our team :(
 - Orlix - KubeCon
   - Maintainers talk accepted
