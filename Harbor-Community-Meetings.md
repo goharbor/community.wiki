@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * @OrlinVasilev - VMware
 * @slushysnowman - NS
+* Vadim Bauer - [8gears Container Registry](https://container-registry.com/)
 
 ### Updates
 
