@@ -25,7 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 
 [Chenyu] Proposal - [Support Cloud Event For Webhook](https://github.com/goharbor/community/pull/213)
-
+[Simon]  Tech talk - [Brief introduction for Project Narrows] (https://github.com/vmware-tanzu/cloud-native-security-inspector)
 
 ## February 8, 2023
 
