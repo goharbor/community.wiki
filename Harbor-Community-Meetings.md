@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * @PaarthAgarwal
 * @[Nageshbansal](https://github.com/Nageshbansal)
 * Jiaolin Yang - VMware
+* [Simon Zhao](https://github.com/4everming) - VMware
 
 ### Discussion Topics
 
