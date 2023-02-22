@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * @OrlinVasilev - VMware
 * @MarcelMue - Giant Swarm
+* @PaarthAgarwal
 ### Discussion Topics
 
 [Chenyu] Proposal - [Support Cloud Event For Webhook](https://github.com/goharbor/community/pull/213)   
