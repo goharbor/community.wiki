@@ -21,12 +21,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## February 22, 2023
 
 ### Attendees
-
+* @OrlinVasilev - VMware
 ### Discussion Topics
 
 [Chenyu] Proposal - [Support Cloud Event For Webhook](https://github.com/goharbor/community/pull/213)   
 [Simon]  Tech talk - [Brief introduction for Project Narrows](https://github.com/vmware-tanzu/cloud-native-security-inspector)
 
+
+### Updates
+- Orlin - Welcome Anmol Kaul - new PM from VMware side!
 ## February 8, 2023
 
 ### Attendees
