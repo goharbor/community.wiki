@@ -30,10 +30,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 [Chenyu] Proposal - [Support Cloud Event For Webhook](https://github.com/goharbor/community/pull/213)   
 [Simon]  Tech talk - [Brief introduction for Project Narrows](https://github.com/vmware-tanzu/cloud-native-security-inspector)
 [Marcel] Harbor-operator - CRD size too large for helm release
-
+[Orlin] Uffizzi - https://github.com/goharbor/harbor/pull/18127 - give it a try on backstage https://pr-16486-deployment-16869-backstage.app.uffizzi.com/
 
 ### Updates
 - Orlin - Welcome Anmol Kaul - new PM from VMware side!
+
+
 ## February 8, 2023
 
 ### Attendees
