@@ -29,7 +29,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin] 2.8 FC and RC1 postpone 1 weeks
   - FC: March 13th -> March 20th
   - RC1: March 27th -> April 3rd
-- [Shijun Sun] Call for French speakers to help in reviewing PR [Improve Portal french translation](https://github.com/goharbor/harbor/pull/18289)
+- [Jiaolin] Call for French speakers to help in reviewing PR [Improve Portal french translation](https://github.com/goharbor/harbor/pull/18289)
 
 ## February 22, 2023
 
