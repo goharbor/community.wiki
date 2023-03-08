@@ -37,11 +37,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 - Orlin - KubeCon Europe 2023
- - Kiosk - PM shifts
- - in person Project meeting 18th April 1pm
- - Maintainers track
- - Drinks?
-- Orlin - LFX Mentroship program 
+  - Kiosk - PM shifts
+  - in person Project meeting 18th April 1pm
+  - Maintainers track
+  - Drinks?
+- Orlin - LFX Mentorship program
+
 ## February 22, 2023
 
 ### Attendees
