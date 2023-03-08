@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * @OrlinVasilev - VMware
 * Jiaolin Yang - VMware
+* Yan Wang - VMware
 
 ### Discussion Topics
 
@@ -30,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - FC: March 13th -> March 20th
   - RC1: March 27th -> April 3rd
 - [Jiaolin] Call for French speakers to help in reviewing PR [Improve Portal french translation](https://github.com/goharbor/harbor/pull/18289)
+- [Yan Wang] Proposal of distribution v1.1 adoption
 
 ## February 22, 2023
 
