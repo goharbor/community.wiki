@@ -33,6 +33,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin] Call for French speakers to help in reviewing PR [Improve Portal french translation](https://github.com/goharbor/harbor/pull/18289)
 - [Yan Wang] Proposal of distribution v1.1 adoption
 
+
+### Updates
+- Orlin - KubeCon Europe 2023
+ - Kiosk - PM shifts
+ - in person Project meeting 18th April 1pm
+ - Maintainers track
+ - Drinks?
+- Orlin - LFX Mentroship program 
 ## February 22, 2023
 
 ### Attendees
