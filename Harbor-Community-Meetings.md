@@ -40,6 +40,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Kiosk - PM shifts
   - in person Project meeting 18th April 1pm
   - Maintainers track
+  - Project Update - Keynote session - ideas please! :)
   - Drinks?
 - Orlin - LFX Mentorship program
 
