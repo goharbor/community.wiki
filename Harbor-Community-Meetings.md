@@ -31,12 +31,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Update the process for proposals - https://github.com/goharbor/harbor/pull/18379
 ### Updates
 - Orlix - KubeCon Project Update 45 sec video:
- - 2.7 and 2.8 release
- - OCI 1.1.0 Spec
- - Cloud Events
- - Deprecations in 2.8 - ChartMuseum and Notary
- - LFX Mentorship program
- - Hope I can fit that in 45 sec :)
+  - 2.7 and 2.8 release
+  - OCI 1.1.0 Spec
+  - Cloud Events
+  - Deprecations in 2.8 - ChartMuseum and Notary
+  - LFX Mentorship program
+  - Hope I can fit that in 45 sec :)
 ## March 08, 2023
 
 ### Attendees
