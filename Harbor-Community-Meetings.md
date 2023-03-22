@@ -36,7 +36,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - 2.7 and 2.8 release
   - OCI 1.1.0 Spec
   - Cloud Events
-  - Deprecations in 2.8 - ChartMuseum and Notary
+  - Deprecations in 2.8 - ChartMuseum(removed) and Notary(cosign) - deprecated(but still there announced since 2.6)
   - LFX Mentorship program
   - Hope I can fit that in 45 sec :)
 - Orlix - 2.8 release date? On KubeCon ? :) April 17th!
