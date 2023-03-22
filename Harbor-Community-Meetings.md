@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Chenyu Zhang - VMware
 * Orlin Vasilev - VMware
 * Jiaolin Yang - VMware
+* [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Discussion Topics
 - [Chenyu] Demo webhook enhancement and CloudEvents integration
