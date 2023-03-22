@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * Chenyu Zhang - VMware
 * Orlin Vasilev - VMware
+* Jiaolin Yang - VMware
 
 ### Discussion Topics
 - [Chenyu] Demo webhook enhancement and CloudEvents integration
