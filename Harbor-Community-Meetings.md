@@ -27,8 +27,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 - [Chenyu] Demo webhook enhancement and CloudEvents integration
 - Orlix
-  - https://github.com/goharbor/community/pull/219
-  - https://github.com/goharbor/harbor/pull/18379
+  - Add Anmol as PM - https://github.com/goharbor/community/pull/219
+  - Update the process for proposals - https://github.com/goharbor/harbor/pull/18379
 ### Updates
 
 
