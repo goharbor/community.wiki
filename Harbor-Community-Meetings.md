@@ -43,6 +43,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlix - LFX Mentorship program dev resources - Equinix only bare metal machines - need another approach - AWS, Linode ... [codespaces](https://github.com/features/codespaces), [GitPod for open source projects](https://www.gitpod.io/for/opensource)
 - Orlix - Harbor at KubeCon 
   - Project meeting on April 18th 1pm Auditorium Center | G111
+- 8gears, is working on a proxy that will allow to fetch HelmCharts as OCI images.
 
 ## March 08, 2023
 
