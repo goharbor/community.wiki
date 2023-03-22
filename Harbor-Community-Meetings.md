@@ -40,7 +40,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - LFX Mentorship program
   - Hope I can fit that in 45 sec :)
 - Orlix - 2.8 release date? On KubeCon ? :) April 17th!
-- Orlix - LFX Mentorship program dev resources - Equinix only bare metal machines - need another approach - AWS, Linode ... https://github.com/features/codespaces, gitpod
+- Orlix - LFX Mentorship program dev resources - Equinix only bare metal machines - need another approach - AWS, Linode ... https://github.com/features/codespaces, [gitpod for open source projects](https://www.gitpod.io/for/opensource)
 - Orlix - Harbor at KubeCon 
   - Project meeting on April 18th 1pm Auditorium Center | G111
 
