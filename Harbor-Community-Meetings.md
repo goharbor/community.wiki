@@ -22,7 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * Chenyu Zhang - VMware
-* Orlin Vasilev - VMware
+* [Orlin Vasilev](https://github.com/OrlinVasilev) - Orlix - VMware
 * Jiaolin Yang - VMware
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
@@ -39,6 +39,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Deprecations in 2.8 - ChartMuseum and Notary
   - LFX Mentorship program
   - Hope I can fit that in 45 sec :)
+- Orlix - 2.8 release date? On KubeCon ? :)
+- LFX Mentorship program dev resources - Equinix only bare metal machines - need another approach - AWS, Linode ... https://github.com/features/codespaces
 ## March 08, 2023
 
 ### Attendees
