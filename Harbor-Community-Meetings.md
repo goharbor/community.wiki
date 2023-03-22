@@ -39,7 +39,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Deprecations in 2.8 - ChartMuseum and Notary
   - LFX Mentorship program
   - Hope I can fit that in 45 sec :)
-- Orlix - 2.8 release date? On KubeCon ? :)
+- Orlix - 2.8 release date? On KubeCon ? :) April 17th!
 - Orlix - LFX Mentorship program dev resources - Equinix only bare metal machines - need another approach - AWS, Linode ... https://github.com/features/codespaces
 - Orlix - Harbor at KubeCon 
   - Project meeting on April 18th 1pm Auditorium Center | G111
