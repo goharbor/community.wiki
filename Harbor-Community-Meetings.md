@@ -31,7 +31,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - Orlix - KubeCon who is joining?
 
 ### Updates
- - 
+ - Orlix - China maintainers and contributors are on holiday today!
+
+
 ## March 22, 2023
 
 ### Attendees
