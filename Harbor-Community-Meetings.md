@@ -19,6 +19,29 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+## April 19, 2023
+
+### Attendees
+* Jiaolin Yang - VMware
+
+### Discussion Topics
+* Discuss 2.9 plan
+   - Initial timeline: 18 April 2023 -> 14 Aug 2023
+   - Proposed Milestones:  
+     * Feature Freeze: 15 May 2023  
+     * Target FC: 17 July 2023  
+     * Target RC1: 31 July 2023  
+     * Target RC2: 07 Aug 2023  
+     * Target GA: 14 Aug 2023  
+   - Major items proposed:
+     * Adopt OCI spec v1.1.0 phase 2
+     * CVE Database
+     * Performance improvement
+     * GC enhancement
+     * Remove Notary v1
+   - The initial 2.9 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.9.0)
+   - The 2.9 candidate list [here](https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.9.0+)
+
 
 ## April 5, 2023
 
