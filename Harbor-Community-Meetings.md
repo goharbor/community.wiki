@@ -51,6 +51,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
    - The initial 2.9 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.9.0)
    - The 2.9 candidate list [here](https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.9.0+)
 
+* Review the proposal for versatile replication filters [proposal 221](https://github.com/goharbor/community/pull/221)
+
 
 ## April 5, 2023
 
