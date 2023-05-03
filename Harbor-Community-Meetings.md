@@ -28,7 +28,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Stefan - OCI Helm Charts - Vadim's project for Helm Chart Migration
 - Stefan - to join the terraform provider effort!
 - Wilfred - Review the proposal for versatile replication filters [proposal 221](https://github.com/goharbor/community/pull/221)
-- Onno - https://github.com/goharbor/harbor/issues/13242
+- Onno Brouwer - 
+https://github.com/goharbor/harbor/issues/13242
+https://github.com/goharbor/harbor/issues/13231
 ## April 19, 2023
 
 ### Attendees
