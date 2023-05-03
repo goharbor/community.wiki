@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Onno Brouwer - 
 https://github.com/goharbor/harbor/issues/13242
 https://github.com/goharbor/harbor/issues/13231
+- Vadim - OCI helm charts proxy - https://github.com/container-registry/helm-charts-oci-proxy
 ## April 19, 2023
 
 ### Attendees
