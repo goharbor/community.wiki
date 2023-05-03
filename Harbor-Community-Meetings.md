@@ -26,7 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 - Orlin - KubeCon China/Chicago - CfP Open
 - Stefan - OCI Helm Charts - Vadim's project for Helm Chart Migration
-
+- Stefan - to join the terraform provider effort!
 
 ## April 19, 2023
 
