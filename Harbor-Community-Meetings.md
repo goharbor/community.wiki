@@ -32,7 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
    - Transparently proxy and transform [Chart Repository styled](https://helm.sh/docs/topics/chart_repository/) Helm Charts as OCI artifacts. Now you can address any public Chart Repository styled Helm Chart as an OCI image.
    - https://github.com/container-registry/helm-charts-oci-proxy 
    - Suggest Vadim to create a blog for this.
-
+- Vadim - When we remove Notary, we should bump the version of Harbor to 3.0
 
 
 ## May 3, 2023
