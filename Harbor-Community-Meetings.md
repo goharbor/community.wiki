@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * Jiaolin Yang - VMware
+* [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Discussion Topics
 - Jiaolin - 2.9 reached to the Feature Freeze date (May 15th)
