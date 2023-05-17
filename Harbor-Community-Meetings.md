@@ -18,6 +18,16 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## May 17, 2023
+
+### Attendees
+* Jiaolin Yang - VMware
+
+### Discussion Topics
+- Jiaolin - 2.9 reached to the Feature Freeze date (May 15th)
+   - Here is the [project board](https://github.com/orgs/goharbor/projects/1)
+   - The complete 2.9 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.9.0)
+
 ## May 3, 2023
 
 ### Attendees
