@@ -28,9 +28,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin - 2.9 reached to the Feature Freeze date (May 15th)
    - Here is the [project board](https://github.com/orgs/goharbor/projects/1)
    - The complete 2.9 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.9.0)
-- Into to **Helm Chart OCI Proxy**
+- Vadim - Into to **Helm Chart OCI Proxy**
    - Transparently proxy and transform [Chart Repository styled](https://helm.sh/docs/topics/chart_repository/) Helm Charts as OCI artifacts. Now you can address any public Chart Repository styled Helm Chart as an OCI image.
    - https://github.com/container-registry/helm-charts-oci-proxy 
+   - Suggest Vadim to create a blog for this.
 
 
 
