@@ -33,7 +33,8 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
 - Florian - Harbor terraform provider release 3.9 and 3.9.1 annoncement and contact Pulumi for update
 - Yan - FOSSA scanner not working
 - Orlin - survey to send a shared document with the questions
-
+- Orlin - for next meeting - the summer vac and release date
+- Orlin - for next meeting - community meeting note taking tool 
 ## May 17, 2023
 
 ### Attendees
