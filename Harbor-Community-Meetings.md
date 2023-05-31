@@ -26,8 +26,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Updates
 - Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
 Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3Arecentpostdate%2Fsticky%2C%2Coperator%2C20%2C2%2C0%2C97796892
+
 ### Discussion Topics
 - Orlin - KubeCon - CfPs?
+  - Yan - KubeCon CfP with MS about Notary v2 signatures
+- Florian - Harbor terraform provider release 3.9 and 3.9.1 annoncement and contact Pulumi for update
+- Yan - FOSSA scanner not working
+- Orlin - survey to send a shared document with the questions
 
 ## May 17, 2023
 
