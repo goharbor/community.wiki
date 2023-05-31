@@ -17,6 +17,15 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
+## May 31, 2023
+
+### Attendees
+* Orlin Vasilev - VMware
+
+### Updates
+- Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
+### Discussion Topics
+- Orlin - KubeCon - CfPs?
 
 ## May 17, 2023
 
