@@ -34,7 +34,8 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
 - Yan - FOSSA scanner not working
 - Orlin - survey to send a shared document with the questions
 - Orlin - for next meeting - the summer vac and release date
-- Orlin - for next meeting - community meeting note taking tool 
+- Orlin - for next meeting - community meeting note taking tool
+- Orlin - malware scanner mail chain 
 ## May 17, 2023
 
 ### Attendees
