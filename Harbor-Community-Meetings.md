@@ -36,6 +36,7 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
 - Orlin - for next meeting - the summer vac and release date
 - Orlin - for next meeting - community meeting note taking tool
 - Orlin - malware scanner mail chain 
+- Yan/Orlin - blog about notary deprecation and use of cosign signatures
 ## May 17, 2023
 
 ### Attendees
