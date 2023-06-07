@@ -17,6 +17,21 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
+
+## June 14, 2023
+
+### Attendees
+* Orlin Vasilev - VMware
+* [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+
+### Updates
+- Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
+Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3Arecentpostdate%2Fsticky%2C%2Coperator%2C20%2C2%2C0%2C97796892
+
+### Discussion Topics
+- Feat(Logging): create new JSON logger - https://github.com/goharbor/harbor/pull/18142 
+
+
 ## May 31, 2023
 
 ### Attendees
