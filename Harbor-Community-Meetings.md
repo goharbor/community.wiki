@@ -29,6 +29,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 * Jiaolin Yang - VMware
 * [Florian Blampey](https://github.com/flbla) - SNCF
+* Lukas Hauser - [TNG Tech](https://www.tngtech.com/)
 
 ### Updates
 - Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
