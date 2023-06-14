@@ -45,6 +45,7 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
 ### Attendees
 * Orlin Vasilev - VMware
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+* [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 - Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
