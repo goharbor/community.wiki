@@ -27,6 +27,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Stefan Stieber - DP DHL
 * Yan Wang - VMWare
 * [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+* Jiaolin Yang - VMware
 
 ### Updates
 - Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
