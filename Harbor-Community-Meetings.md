@@ -33,6 +33,7 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
 - Feat(Logging): create new JSON logger - https://github.com/goharbor/harbor/pull/18142 
 - ([Andrea](https://github.com/afrittoli/)) - [CDEvents](https://cdevents.dev) Proposal: [issue](https://github.com/goharbor/community/issues/225), [draft](https://hackmd.io/fNI4B111Sq6HESk7a5KVNA)
 - Cyberwatch - demo! - Florian Wininger
+- [Update of the go client](https://github.com/goharbor/go-client/pull/16) - Lukas Hauser
 
 ## May 31, 2023
 
