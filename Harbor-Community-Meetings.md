@@ -25,6 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 * [Andrea Frittoli](https://github.com/afrittoli/) - IBM, [CDEvents](https://cdevents.dev), [CDF](https://cd.foundation)
 * Stefan Stieber - DP DHL
+* Yan Wang - VMWare
 
 ### Updates
 - Thomas - Harbor Operator - update community meeting - recording - https://www.youtube.com/watch?v=dZBNPIv6fug
