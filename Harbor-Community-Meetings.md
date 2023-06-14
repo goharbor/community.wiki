@@ -41,6 +41,7 @@ Invite : https://lists.cncf.io/g/harbor-users/message/308?p=%2C%2C%2C20%2C0%2C0%
       - Orlin - to provide links in new proposal for event implementation
 - Cyberwatch - demo! - Florian Wininger
 - [Update of the go client](https://github.com/goharbor/go-client/pull/16) - Lukas Hauser
+- Go-client, and return values. 
 - [Help With REDIS](https://github.com/goharbor/harbor/issues/18200) - Stefan Stieber
 
 ## May 31, 2023
