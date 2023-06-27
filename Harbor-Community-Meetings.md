@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * Orlin Vasilev - VMware
+* David van der Spek - Plural
 
 ### Updates
 
@@ -30,6 +31,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - KubeCon Project Update - August 10th, - topics please release 2.9
     - Maintainers tracks for KubeCon China and NA
     - Kiosks for KubeCon China and NA
+ - David
+    - Demo of PR #18686 to fix IRSA on AWS
 
 ## June 14, 2023
 
