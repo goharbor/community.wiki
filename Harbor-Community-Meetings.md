@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * Orlin Vasilev - VMware
 * David van der Spek - Plural
+* Andrea Frittoli - IBM
 
 ### Updates
 
@@ -33,6 +34,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Kiosks for KubeCon China and NA
  - David
     - Demo of PR #18686 to fix IRSA on AWS
+ - Andrea
+    - Demo of PR #18853 for [CDEvents adoption proposal](https://github.com/goharbor/community/pull/229/files?short_path=aebf0e9#diff-aebf0e9e161795102162cb6c29da408fdc5f5933adff378b2362e569b08a91d6)
 
 ## June 14, 2023
 
