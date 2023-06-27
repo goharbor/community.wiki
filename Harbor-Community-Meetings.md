@@ -18,6 +18,19 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## June 28, 2023
+
+### Attendees
+* Orlin Vasilev - VMware
+
+### Updates
+
+### Discussion Topics
+ - Orlin 
+    - KubeCon Project Update - August 10th, - topics please release 2.9
+    - Maintainers tracks for KubeCon China and NA
+    - Kiosks for KubeCon China and NA
+
 ## June 14, 2023
 
 ### Attendees
