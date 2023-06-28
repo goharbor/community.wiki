@@ -22,7 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * Orlin Vasilev - VMware
-* David van der Spek - Plural
+* [David van der Spek](https://github.com/DavidSpek) - [Plural](https://www.plural.sh/)
 * Andrea Frittoli - IBM
 * Stefan Stieber - DHL
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
