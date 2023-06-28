@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Orlin Vasilev - VMware
 * David van der Spek - Plural
 * Andrea Frittoli - IBM
+* Stefan Stieber - DHL
 
 ### Updates
 
@@ -36,6 +37,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Demo of PR #18686 to fix IRSA on AWS
  - Andrea
     - Demo of PR #18853 for [CDEvents adoption proposal](https://github.com/goharbor/community/pull/229/files?short_path=aebf0e9#diff-aebf0e9e161795102162cb6c29da408fdc5f5933adff378b2362e569b08a91d6)
+ - Stefan
+    - Proposal for migration guide Helm -> OCI ([Link](https://github.com/goharbor/harbor/wiki/Migrate-helm-chart-to-oci-registry-in-Harbor))
+    - Gist for script, that reads all charts from a project and then pushes it as an OCI artifact to the registry [Link to GIST](https://gist.github.com/srvsstieber/96443b8d022af2ac8582baa948fb614b)
 
 ## June 14, 2023
 
