@@ -25,6 +25,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * David van der Spek - Plural
 * Andrea Frittoli - IBM
 * Stefan Stieber - DHL
+* [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+
 
 ### Updates
 
@@ -40,6 +42,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - Stefan
     - Proposal for migration guide Helm -> OCI ([Link](https://github.com/goharbor/harbor/wiki/Migrate-helm-chart-to-oci-registry-in-Harbor))
     - Gist for script, that reads all charts from a project and then pushes it as an OCI artifact to the registry [Link to GIST](https://gist.github.com/srvsstieber/96443b8d022af2ac8582baa948fb614b)
+  - Vadim – Lets fix the GC, sorting open GC issues, etc.
 
 ## June 14, 2023
 
