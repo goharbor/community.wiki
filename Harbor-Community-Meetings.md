@@ -26,7 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Andrea Frittoli - IBM
 * Stefan Stieber - DHL
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
-
+* [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 
