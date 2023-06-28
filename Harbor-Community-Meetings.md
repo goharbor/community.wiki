@@ -44,7 +44,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - Stefan
     - Proposal for migration guide Helm -> OCI ([Link](https://github.com/goharbor/harbor/wiki/Migrate-helm-chart-to-oci-registry-in-Harbor))
     - Gist for script, that reads all charts from a project and then pushes it as an OCI artifact to the registry [Link to GIST](https://gist.github.com/srvsstieber/96443b8d022af2ac8582baa948fb614b)
-  - Vadim – Lets fix the GC, sorting open GC issues, etc. PRs: https://github.com/goharbor/harbor/pull/18855 https://github.com/goharbor/harbor/pull/18861 
+  - Vadim – Lets fix the GC, sorting open GC issues, etc. open PRs: [18855](https://github.com/goharbor/harbor/pull/18855), [18861](https://github.com/goharbor/harbor/pull/18861), [18576](https://github.com/goharbor/harbor/pull/18576), [16516](https://github.com/goharbor/harbor/pull/16516)
 
   - Thomas - Doc about Notary -> cosign "migration"
   - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
