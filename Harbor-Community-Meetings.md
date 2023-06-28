@@ -44,6 +44,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Gist for script, that reads all charts from a project and then pushes it as an OCI artifact to the registry [Link to GIST](https://gist.github.com/srvsstieber/96443b8d022af2ac8582baa948fb614b)
   - Vadim – Lets fix the GC, sorting open GC issues, etc.
   - Thomas - Doc about Notary -> cosign "migration"
+  - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
 
 ## June 14, 2023
 
