@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 * [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 * Jiaolin Yang - VMware
+* [Wilfed Almeida](https://github.com/WilfredAlmeida) - Former LFX Mentee
 
 ### Updates
 
@@ -46,6 +47,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Vadim – Lets fix the GC, sorting open GC issues, etc.
   - Thomas - Doc about Notary -> cosign "migration"
   - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
+  - Wilfred - Talk about ephemeral VMs for PRs powered by [UffizziCloud](https://github.com/UffizziCloud/uffizzi)
 
 ## June 14, 2023
 
