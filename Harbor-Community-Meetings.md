@@ -20,9 +20,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## July 12, 2023
 ### Attendees
+- Orlin Vasilev (VMware)
 ### Updates
+- Orlin - KubeCon China is all set
+- Orlin - CNCF Cluster AWS Account for Harbor available
 ### Discussion Topics
 - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
+- Orlin - KubeCon NA 2023 - Kiosk, Project meeting, Maintainers track, Project Update!
+- Orlin 
 
 ## June 28, 2023
 
