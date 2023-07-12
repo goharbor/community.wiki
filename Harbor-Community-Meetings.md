@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Orlin Vasilev (VMware)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 ### Updates
 - Orlin - KubeCon China is all set
 - Orlin - CNCF Cluster AWS Account for Harbor available
