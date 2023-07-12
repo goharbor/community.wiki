@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
 - Orlin - KubeCon NA 2023 - Kiosk, Project meeting, Maintainers track, Project Update!
 - Orlin 
+- Yan Wang - Community 2.9 release update
 
 ## June 28, 2023
 
