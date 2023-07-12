@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin - KubeCon NA 2023 - Kiosk, Project meeting, Maintainers track, Project Update!
 - Orlin - Zapier account under cncf-harbor-maintainers@lists.cncf.io - Zoom to Youtube 
 - Yan Wang - Community 2.9 release update
+- Orlin - https://github.com/goharbor/harbor/pull/18767 - CNCF is ok with the change!
 
 ## June 28, 2023
 
