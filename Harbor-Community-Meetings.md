@@ -21,6 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## July 12, 2023
 ### Attendees
 - Orlin Vasilev (VMware)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 ### Updates
 - Orlin - KubeCon China is all set
 - Orlin - CNCF Cluster AWS Account for Harbor available
