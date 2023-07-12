@@ -18,6 +18,12 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## July 12, 2023
+### Attendees
+### Updates
+### Discussion Topics
+- Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
+
 ## June 28, 2023
 
 ### Attendees
@@ -47,7 +53,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Vadim – Lets fix the GC, sorting open GC issues, etc. open PRs: [18855](https://github.com/goharbor/harbor/pull/18855), [18861](https://github.com/goharbor/harbor/pull/18861), [18576](https://github.com/goharbor/harbor/pull/18576), [16516](https://github.com/goharbor/harbor/pull/16516) [Open GC Issues](https://github.com/goharbor/harbor/issues?q=is%3Aissue+is%3Aopen+GC), suggested solution https://github.com/goharbor/harbor/issues/12948#issuecomment-1545296951
 
   - Thomas - Doc about Notary -> cosign "migration"
-  - Daojun - Introduce the security Hub feature: https://github.com/stonezdj/community/blob/add_cve_search/proposals/new/securityhub.md
   - Wilfred - Talk about ephemeral VMs for PRs powered by [UffizziCloud](https://github.com/UffizziCloud/uffizzi)
 
 ## June 14, 2023
