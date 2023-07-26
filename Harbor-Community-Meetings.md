@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Florian Blampey](https://github.com/flbla) - SNCF
 - Jiaolin Yang - VMware
+- [Yan Wang](https://github.com/wy65701436) - VMWare
 
 ### Updates
 - Orlin - If your talk in accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
