@@ -27,8 +27,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 - Orlin - looking for someone to replace me on 9th, 23rd - August and 6th of September to lead community meetings!
-- Orlin - Any other project who needs resources in CNCF Cluster for testing and builds drop me a line to figure this out
-
+- Orlin - Any other sub-project who needs resources in CNCF Cluster for testing and builds drop me a line to figure this out
+- Orlin - Add label: target/X.X.X in the community repository for proposals as well so we can keep track!
+ 
 ## July 12, 2023
 ### Attendees
 - Orlin Vasilev (VMware)
