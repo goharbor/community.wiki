@@ -18,6 +18,17 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## July 26, 2023
+### Attendees
+- [Orlin Vasilev](https://github.com/OrlinVasilev) [VMware](https://github.com/vmware-tanzu)
+
+### Updates
+- Orlin - If your talk in accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
+
+### Discussion Topics
+- Orlin - looking for someone to replace me on 9th, 23rd - August and 6th of September to lead community meetings!
+- Orlin - Any other project who needs resources in CNCF Cluster for testing and builds drop me a line to figure this out
+
 ## July 12, 2023
 ### Attendees
 - Orlin Vasilev (VMware)
