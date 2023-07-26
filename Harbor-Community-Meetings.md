@@ -27,7 +27,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Yan Wang](https://github.com/wy65701436) - VMWare
 
 ### Updates
-- Orlin - If your talk in accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
+- Orlin - If your talk is accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
 
 ### Discussion Topics
 - Orlin - looking for someone to replace me on 9th, 23rd - August and 6th of September to lead community meetings!
@@ -35,6 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin - Add label: target/X.X.X in the community repository for proposals as well so we can keep track!
 - Orlin - LFX Mentorship program - LET'S COMPLETE THIS :) - https://github.com/goharbor/community/pulls?q=is%3Apr+is%3Aopen+label%3ALFX-
 - Yan/Jiaolin - 2.9 Release postponed for August 21st
+- Yan/Thomas - operator release 1.4 GA with v2.9
 
 Mentorship
 ## July 12, 2023
