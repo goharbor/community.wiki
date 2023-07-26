@@ -20,7 +20,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## July 26, 2023
 ### Attendees
-- [Orlin Vasilev](https://github.com/OrlinVasilev) [VMware](https://github.com/vmware-tanzu)
+- [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
 
 ### Updates
 - Orlin - If your talk in accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
