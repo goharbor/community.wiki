@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Florian Blampey](https://github.com/flbla) - SNCF
 
 ### Updates
 - Orlin - If your talk in accepted in KubeCon China/NA Please drop me a line so I can write up a blog for China first and then Chicago
