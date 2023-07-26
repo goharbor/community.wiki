@@ -35,7 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin - Add label: target/X.X.X in the community repository for proposals as well so we can keep track!
 - Orlin - LFX Mentorship program - LET'S COMPLETE THIS :) - https://github.com/goharbor/community/pulls?q=is%3Apr+is%3Aopen+label%3ALFX-
 - Yan/Jiaolin - 2.9 Release postponed for August 21st
-- Yan/Thomas - operator release 1.4 GA with v2.9
+- Yan/Thomas - operator release 1.4(for v2.6) released with v2.9
 
 Mentorship
 ## July 12, 2023
