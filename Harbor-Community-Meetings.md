@@ -18,6 +18,21 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## Auguest 9, 2023
+### Attendees
+- [Yan Wang](https://github.com/wy65701436) - VMWare
+
+### Updates
+- Yan - Community 2.9 release update, we are now in [RC1](https://github.com/goharbor/harbor/releases/tag/v2.9.0-rc1).
+- Yan - KubeCon Shanghai 2023
+  - Kiosk - PM shifts
+  - Maintainers track
+  - Lighting talk
+  - Project Update - Keynote session
+
+### Discussion Topics
+- NA
+
 ## July 26, 2023
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
