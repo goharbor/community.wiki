@@ -21,7 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## Auguest 9, 2023
 ### Attendees
 - [Yan Wang](https://github.com/wy65701436) - VMWare
-
+- [Shrikanth ND] Mercedes-Benz R&D India
 ### Updates
 - Yan - Community 2.9 release update, we are now in [RC1](https://github.com/goharbor/harbor/releases/tag/v2.9.0-rc1).
 - Yan - KubeCon Shanghai 2023
