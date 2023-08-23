@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Yan Wang](https://github.com/wy65701436) - VMWare
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Jiaolin Yang] - VMWare
 
 ### Updates
 - Yan - 2.9 Release postponed for August 21st due to the RC2 is beeing blocked by the critical CVEs that require fixes from the Photon team.
