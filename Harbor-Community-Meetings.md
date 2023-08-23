@@ -18,7 +18,30 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
-## Auguest 9, 2023
+## August 23, 2023
+### Attendees
+- [Yan Wang](https://github.com/wy65701436) - VMWare
+
+### Updates
+- Yan - 2.9 Release postponed for August 21st due to the RC2 is beeing blocked by the critical CVEs that require fixes from the Photon team.
+
+### Discussion Topics
+* Discuss 2.10 plan
+   - Initial timeline: 28 Aug 2023 -> 18 Dec 2023
+   - Proposed Milestones:  
+     * Feature Freeze: 25 Sep 2023  
+     * Target FC: 20 Nov 2023  
+     * Target RC1: 04 Dec 2023  
+     * Target RC2: 11 Dec 2023  
+     * Target GA: 18 Dec 2023  
+   - Major items proposed:
+     * SBom Integration
+     * Advanced Robot access UI access
+     * Distribution Spec v1.1 phase 3
+   - The initial 2.10 list [here](https://github.com/goharbor/harbor/issues?q=is%3Aissue+label%3Atarget%2F2.10.0)
+   - The 2.10 candidate list [here](https://github.com/goharbor/harbor/issues?q=is%3Aopen+is%3Aissue+label%3Acandidate%2F2.10.0+)
+
+## August 9, 2023
 ### Attendees
 - [Yan Wang](https://github.com/wy65701436) - VMWare
 - Shrikanth ND Mercedes-Benz R&D India
