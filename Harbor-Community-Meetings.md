@@ -25,7 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - VMWare
 
 ### Updates
-- Yan - 2.9 Release postponed for August 21st due to the RC2 is beeing blocked by the critical CVEs that require fixes from the Photon team.
+- Yan - 2.9 Release postponed for August 31st due to the RC2 is beeing blocked by the critical CVEs that require fixes from the Photon team.
 
 ### Discussion Topics
 * Discuss 2.10 plan
