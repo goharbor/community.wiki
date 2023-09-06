@@ -25,7 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
 
-- Demo of replication between harbor and volcengine registry
+- Yuchen Zhu - Demo of replication between harbor and volcengine registry
 
 ## August 23, 2023
 ### Attendees
