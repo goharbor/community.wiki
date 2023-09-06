@@ -20,6 +20,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## Sep 6, 2023
 ### Attendees
+- [Jiaolin Yang] - VMWare
 
 ### Updates
 
