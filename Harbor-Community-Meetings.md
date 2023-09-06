@@ -20,10 +20,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## Sep 6, 2023
 ### Attendees
-- [Jiaolin Yang] - VMWare
-- [Florian Blampey](https://github.com/flbla) - SNCF
+- [Yan Wang](https://github.com/wy65701436) - VMware
 
 ### Updates
+- Rolled back the problematic v2.9.0 binaries and published an new one. The digest of problematic goharbor/harbor-portal:v2.9.0 is sha256:ff216a14f71c38b9e5210b81e0cdd40eca88dda447f9eaecac05403260c73378, if you prefer not to replace all images, it is crucial to at least replace the goharbor/harbor-portal:v2.9.0 image.
 
 ### Discussion Topics
 
