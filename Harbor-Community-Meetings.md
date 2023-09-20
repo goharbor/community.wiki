@@ -20,7 +20,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## Sep 20, 2023
 ### Attendees
-[Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
+- [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 - Orlin - PR for Blog post KubeCon Shanghai - https://github.com/goharbor/website/pull/497
