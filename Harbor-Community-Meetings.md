@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 - Orlin - PR for Blog post KubeCon Shanghai - https://github.com/goharbor/website/pull/497
+- Jiaolin - Sep 29th to Oct 6th will be the Mid-Autumn Festival and National Day holidays. Beijing team will be off during that week.
 
 ### Discussion Topics
 
