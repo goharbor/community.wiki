@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
  will be the Mid-Autumn Festival and National Day holidays. Beijing team will be off during that week.
 
 ### Discussion Topics
+ -  Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic
 
 ## Sep 20, 2023
 ### Attendees
