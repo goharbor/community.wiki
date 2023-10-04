@@ -23,12 +23,17 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- Josh/Vibhav - Ufizzi
+- Ahmed/Jerome/Hamdi 
 
 ### Updates
  will be the Mid-Autumn Festival and National Day holidays. Beijing team will be off during that week.
 
 ### Discussion Topics
- -  Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic
+ - Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic
+ - Josh/Vibhav - https://github.com/goharbor/harbor/pull/19415  ; https://github.com/waveywaves/harbor/ 
+ - Hamdi/Ahmed/Jerome - https://github.com/goharbor/harbor/issues/19385
+
 
 ## Sep 20, 2023
 ### Attendees
