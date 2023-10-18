@@ -27,7 +27,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussion Topics
  - [Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic](https://github.com/goharbor/community/pull/233/files)
- - Orlin/Josh/Vibhav - https://github.com/goharbor/harbor/pull/19415; https://github.com/waveywaves/harbor/ 
+ - Orlin/Josh/Vibhav - Uffizzi:
+   - actual PR for CI https://github.com/goharbor/harbor/pull/19415; 
+   - docs https://github.com/goharbor/website/pull/501
+   - demo https://github.com/waveywaves/harbor/ 
 
 
 
