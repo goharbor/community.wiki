@@ -25,7 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - SNCF
 
 ### Updates
-
+- Yan Wang - KubeCon Shanghai update !!
 
 ### Discussion Topics
  - [Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic](https://github.com/goharbor/community/pull/233/files)
