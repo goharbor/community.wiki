@@ -21,6 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## Oct 18, 2023
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Florian Blampey](https://github.com/flbla) - SNCF
 
 ### Updates
