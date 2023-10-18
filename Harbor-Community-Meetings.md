@@ -23,7 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
 
 ### Updates
- will be the Mid-Autumn Festival and National Day holidays. Beijing team will be off during that week.
+
 
 ### Discussion Topics
  - [Idea, of adding automatic image patching to Harbor using https://github.com/project-copacetic/copacetic](https://github.com/goharbor/community/pull/233/files)
