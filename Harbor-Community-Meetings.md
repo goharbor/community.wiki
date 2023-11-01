@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - [VMware](https://github.com/vmware-tanzu)
 
 ### Updates
+- Jiaolin Yang - [Harbor at Windy KubeCon + CloudNativeCon North America 2023 - Chicago](https://goharbor.io/blog/harbor-at-kubecon-chicago-2023/)
 - Shijun Sun - Proposal: [Expose robot-full-permission on the Harbor UI](https://github.com/goharbor/community/pull/232)
 
 ### Discussion Topics 
