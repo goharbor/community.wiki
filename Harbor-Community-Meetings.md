@@ -23,7 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - [VMware](https://github.com/vmware-tanzu)
 
 ### Updates
-- Shijun Sun - Proposal: Expose robot-full-permission on the Harbor UI[https://github.com/goharbor/community/pull/232]
+- Shijun Sun - Proposal: [Expose robot-full-permission on the Harbor UI](https://github.com/goharbor/community/pull/232)
 
 ### Discussion Topics 
 
