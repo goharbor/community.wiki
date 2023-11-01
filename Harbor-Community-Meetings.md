@@ -18,6 +18,15 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## Nov 01, 2023
+### Attendees
+- [Jiaolin Yang] - [VMware](https://github.com/vmware-tanzu)
+
+### Updates
+- Shijun Sun - Proposal: Expose robot-full-permission on the Harbor UI[https://github.com/goharbor/community/pull/232]
+
+### Discussion Topics 
+
 ## Oct 18, 2023
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [VMware](https://github.com/vmware-tanzu)
@@ -33,17 +42,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
    - actual PR for CI https://github.com/goharbor/harbor/pull/19415; 
    - docs https://github.com/goharbor/website/pull/501
    - demo https://github.com/waveywaves/harbor/ 
-
-## Nov 01, 2023
-### Attendees
-- [Jiaolin Yang] - [VMware](https://github.com/vmware-tanzu)
-
-### Updates
-- Shijun Sun - Proposal: Expose robot-full-permission on the Harbor UI[https://github.com/goharbor/community/pull/232]
-
-### Discussion Topics 
-
-
 
 ## Oct 4, 2023
 ### Attendees
