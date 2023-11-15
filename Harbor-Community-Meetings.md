@@ -18,6 +18,15 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## Nov 15, 2023
+### Attendees
+- Jiaolin Yang - [VMware](https://github.com/vmware-tanzu) 
+
+### Updates
+- Jiaolin Yang - release 2.10 status update
+
+### Discussion Topics 
+
 ## Nov 01, 2023
 ### Attendees
 - Jiaolin Yang - [VMware](https://github.com/vmware-tanzu) 
