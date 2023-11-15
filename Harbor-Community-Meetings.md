@@ -20,7 +20,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## Nov 15, 2023
 ### Attendees
-- Jiaolin Yang - [VMware](https://github.com/vmware-tanzu) 
+- Jiaolin Yang - [VMware](https://github.com/vmware-tanzu)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 - Jiaolin Yang - release 2.10 status update
@@ -31,6 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Jiaolin Yang - [VMware](https://github.com/vmware-tanzu) 
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 - Jiaolin Yang - [Harbor at Windy KubeCon + CloudNativeCon North America 2023 - Chicago](https://goharbor.io/blog/harbor-at-kubecon-chicago-2023/)
