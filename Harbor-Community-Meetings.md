@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics 
 
 - Harbor on ARM, current state and adoption. – Vadim 
+- Access to Replicated's Compatibility Matrix - Dex
 
 ## Nov 15, 2023
 ### Attendees
