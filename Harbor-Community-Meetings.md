@@ -27,9 +27,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Updates
 - Jiaolin Yang - release 2.10 status update
 
+
 ### Discussion Topics 
 
-
+- Harbor on ARM, current state and adoption. – Vadim 
 
 ## Nov 15, 2023
 ### Attendees
