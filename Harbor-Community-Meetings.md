@@ -26,7 +26,10 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
-- Jiaolin Yang - release 2.10 status update, RC will arrive next week (#49), Request to community to test 2.10
+- Jiaolin Yang - release 2.10 status updates
+  - RC will arrive next week (#49)
+  - Request to community to test 2.10
+  - Release is on track for December
 
 
 ### Discussion Topics 
