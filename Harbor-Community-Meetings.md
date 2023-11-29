@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin Yang - [VMware](https://github.com/vmware-tanzu)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- Shrikanth ND - Mercedes-Benz AG Group
 
 ### Updates
 - Jiaolin Yang - release 2.10 status updates
