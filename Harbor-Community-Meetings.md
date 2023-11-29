@@ -37,6 +37,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics 
 
 - Recap Harbor @KubeCon
+  - Harbor talks https://www.youtube.com/watch?v=1QWy2zO0gBY&list=PLj6h78yzYM2MYc0X1465RzF_7Cqf7bnqL&index=200
 - Harbor on ARM, current state and adoption. – Vadim 
 - Access to Replicated's Compatibility Matrix - Dex
 
