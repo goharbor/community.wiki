@@ -25,11 +25,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Updates
-- Jiaolin Yang - release 2.10 status update
+- Jiaolin Yang - release 2.10 status update, RC will arrive next week (#49), Request to community to test 2.10
 
 
 ### Discussion Topics 
 
+- Recap Harbor @KubeCon
 - Harbor on ARM, current state and adoption. – Vadim 
 - Access to Replicated's Compatibility Matrix - Dex
 
