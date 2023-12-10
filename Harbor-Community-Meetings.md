@@ -19,6 +19,14 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+
+## Dec 13, 2023
+### Attendees
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+### Updates
+### Discussion Topics 
+ - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
+
 ## Nov 29, 2023
 ### Attendees
 - Jiaolin Yang - [VMware](https://github.com/vmware-tanzu)
@@ -36,7 +44,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ### Discussion Topics 
-
 - Recap Harbor @KubeCon
   - Harbor talks https://www.youtube.com/watch?v=1QWy2zO0gBY&list=PLj6h78yzYM2MYc0X1465RzF_7Cqf7bnqL&index=200
 - Harbor on ARM, current state and adoption. – Vadim 
