@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## Dec 13, 2023
 ### Attendees
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Florian Blampey](https://github.com/flbla) - SNCF
 ### Updates
 ### Discussion Topics 
  - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
