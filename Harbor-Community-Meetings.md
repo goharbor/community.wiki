@@ -33,6 +33,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
  - Harbor on ARM, what we should have 
  - Make Harbor Contributor friendly
+    - devpod
+    - gitpod
 
 ## Nov 29, 2023
 ### Attendees
