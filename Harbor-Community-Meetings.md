@@ -31,6 +31,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - ask for review on the doc PR for 2.10 feature: https://github.com/goharbor/website/pull/517
 ### Discussion Topics 
  - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
+ - Harbor on ARM, what we should have 
+ - Make Harbor Contributor friendly
 
 ## Nov 29, 2023
 ### Attendees
