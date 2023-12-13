@@ -35,6 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - Make Harbor Contributor friendly
     - devpod
     - gitpod
+    - uffizzi
 
 ## Nov 29, 2023
 ### Attendees
