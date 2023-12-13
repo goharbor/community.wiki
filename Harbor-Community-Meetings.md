@@ -25,6 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Florian Blampey](https://github.com/flbla) - SNCF
 - Jiaolin Yang
+- [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware/Broadcom 
 ### Updates
 - Jiaolin Yang - release 2.10 status updates
   - ask for review on the doc PR for 2.10 feature: https://github.com/goharbor/website/pull/517
