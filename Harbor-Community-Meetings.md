@@ -19,6 +19,14 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
+## Jan 10, 2024
+### Attendees
+- [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware/Broadcom 
+### Updates
+### Discussion Topics 
+- Orlin - Product Owner/Project Manager roles in the community - we don't have acting PM/PO for the last 2 years...
+- Orlin - Migrate this meeting notes to hackmd.io
+
 
 ## Dec 13, 2023
 ### Attendees
