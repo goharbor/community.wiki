@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## Jan 10, 2024
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware/Broadcom 
+- [Jiaolin Yang] - VMware/Broadcom 
 ### Updates
 - Jiaolin - 2.11 plan proposal
   - focus on SBOM - https://github.com/goharbor/harbor/issues/19130
