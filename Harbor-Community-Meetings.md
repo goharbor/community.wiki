@@ -23,6 +23,16 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware/Broadcom 
 ### Updates
+- Jiaolin - 2.11 plan proposal
+  - focus on SBOM - https://github.com/goharbor/harbor/issues/19130
+  - Proposed Milestones:
+    - Feature Freeze: 22 Jan 2024
+    - Target FC: 18 Mar 2024
+    - Target RC1: 01 Apr 2024
+    - Target RC2: 08 Apr 2024
+    - Target GA: 15 Apr 2024
+  - 2.11 candidate list - https://github.com/goharbor/harbor/labels/candidate%2F2.11.0
+
 ### Discussion Topics 
 - Orlin - Product Owner/Project Manager roles in the community - we don't have acting PM/PO for the last 2 years...
 - Orlin - Migrate this meeting notes to hackmd.io
