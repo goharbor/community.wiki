@@ -42,6 +42,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Vadim - Feature proposal. First class support for other OCI artifacts based on [this discussion](https://github.com/goharbor/harbor/discussions/18396#discussioncomment-5600339).
 - Orlin - Product Owner/Project Manager roles in the community - we don't have acting PM/PO for the last 2 years...
 - Orlin - Migrate these meeting notes to hackmd.io
+- Lukas - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
 - Vadim - Fixes and new features in [Chartmuseum2OCI](https://github.com/goharbor/chartmuseum-migration-tools/tree/main/chartmuseum2oci)
 
 
