@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 - Jiaolin - 2.11 plan proposal
+  - Community proposals --> https://github.com/goharbor/harbor/discussions/19791
   - focus on SBOM - https://github.com/goharbor/harbor/issues/19130
   - Proposed Milestones:
     - Feature Freeze: 22 Jan 2024
