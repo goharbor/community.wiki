@@ -23,6 +23,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - VMware/Broadcom 
 - [Jiaolin Yang] - VMware/Broadcom 
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+
 ### Updates
 - Jiaolin - 2.11 plan proposal
   - focus on SBOM - https://github.com/goharbor/harbor/issues/19130
@@ -37,7 +39,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics 
 - Orlin - Product Owner/Project Manager roles in the community - we don't have acting PM/PO for the last 2 years...
 - Orlin - Migrate this meeting notes to hackmd.io
- - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
 
 
 ## Dec 13, 2023
