@@ -44,7 +44,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin - Migrate these meeting notes to hackmd.io
 - Lukas - Automating go-client releasing https://github.com/goharbor/go-client/pull/22
 - Vadim - Fixes and new features in [Chartmuseum2OCI](https://github.com/goharbor/chartmuseum-migration-tools/tree/main/chartmuseum2oci)
-
+- Vadim - LFX Mentorship program - https://docs.google.com/document/d/1cIu0I9QfMpb1Sbca1X7b4paKiJPw3imgm73yNxoR2sc/edit#heading=h.nskv58mbgc4o
 
 
 ## Dec 13, 2023
