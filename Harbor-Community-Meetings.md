@@ -32,7 +32,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Not many ongoing operations
   - Suggestion (Communicate with people on mailing list, Slack, and discussion to ask for contributions) @orlin
 - User Harbor ourselves [#237](https://github.com/goharbor/community/pull/237/files) @vad1mo
- 
+- Maintainer track accepted for KubeCon (Preparation)
+- Second presentation accepted: Leveraging OCI 1.1 for Enhanced SBOM Integration and Vulnerability Scanning in Harbor
 
 
 ## Jan 10, 2024
