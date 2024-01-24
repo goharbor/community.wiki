@@ -26,9 +26,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Updates
 - Security Mailing List Request
-- Open PRs (Website, Harbor Core, Harbor Helm), review an accept the easy ones.
+- Open PRs (Website, Harbor Core, Harbor Helm), review and accept the easy ones)
 - Community Proposals 2.11 (Currently one)
-- User Harbor ourselves [#237](https://github.com/goharbor/community/pull/237/files)
+- Harbor Operator (still 2.4 release)
+  - Not many ongoing operations
+  - Suggestion (Communicate with people on mailing list, Slack, and discussion to ask for contributions) @orlin
+- User Harbor ourselves [#237](https://github.com/goharbor/community/pull/237/files) @vad1mo
  
 
 
