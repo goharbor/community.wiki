@@ -32,6 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Not a VMware employee anymore but stays as Community Lead
   - Maintainers track
   - KubeCon Keynote Update Video uploaded
+- - LFX Insights v3 for Harbor --> (Activate)
 
 ## Jan 24, 2024
 ### Attendees
