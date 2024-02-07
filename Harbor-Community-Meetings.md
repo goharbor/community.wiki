@@ -35,7 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - KubeCon Keynote Update Video uploaded
 - LFX Insights v3 for Harbor --> (Orlin will request activation)
 - Switching from base images to scratch, (distroless or wolfi if scratch is not supported). A proposal(tbd)
-- https://github.com/goharbor/harbor/issues/19695 => Thomad Coudert
+- Issue about Redis cache => https://github.com/goharbor/harbor/issues/19695 (Thomas Coudert)
 
 ## Jan 24, 2024
 ### Attendees
