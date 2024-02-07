@@ -32,8 +32,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Not a VMware employee anymore but stays as Community Lead
   - Maintainers track
   - KubeCon Keynote Update Video uploaded
-- LFX Insights v3 for Harbor --> (Orling will request activation)
-- 
+- LFX Insights v3 for Harbor --> (Orlin will request activation)
+- Switching from base images to scratch, (distroless or wolfi if scratch is not supported). A proposal(tbd)
 
 ## Jan 24, 2024
 ### Attendees
