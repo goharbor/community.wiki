@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - SNCF
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - none :) 
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Aman](https://github.com/amands98) - Open Source Developer :)
 
 ### Updates
 - Harbor LFX Mentorship program
@@ -36,6 +37,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - LFX Insights v3 for Harbor --> (Orlin will request activation)
 - Switching from base images to scratch, (distroless or wolfi if scratch is not supported). A proposal(tbd)
 - Issue about Redis cache => https://github.com/goharbor/harbor/issues/19695 (Thomas Coudert)
+- [Revamping the harbor-cli](https://github.com/goharbor/harbor-cli/pull/4)(@amands98)
+
 
 ## Jan 24, 2024
 ### Attendees
