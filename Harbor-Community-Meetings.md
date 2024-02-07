@@ -28,7 +28,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Harbor LFX Mentorship program
 - https://mentorship.lfx.linuxfoundation.org/project/8654848d-1233-4e9f-8ed6-559af0ea8298
 - https://mentorship.lfx.linuxfoundation.org/project/31d2e818-5ce1-4f87-aba1-a8b2f71a0e01
-- Orlin - Not a VMware employee anymore but stays as Community Lead
+- Orlin 
+  - Not a VMware employee anymore but stays as Community Lead
+  - Maintainers track
+  - KubeCon Keynote Update Video uploaded
+
 ## Jan 24, 2024
 ### Attendees
 - [Jiaolin Yang] - VMware/Broadcom 
