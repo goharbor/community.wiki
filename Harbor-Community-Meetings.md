@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Florian Blampey](https://github.com/flbla) - SNCF
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - none :) 
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Updates
 - Harbor LFX Mentorship program
