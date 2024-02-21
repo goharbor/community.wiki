@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Florian Blampey](https://github.com/flbla) - SNCF
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Jiaolin Yang] - Broadcom
 
 ### Notes
 - Scarf.sh, How it can help to visualize and analyze how harbor is used. Related [PR#19725 ](https://github.com/goharbor/harbor/pull/19725) 
