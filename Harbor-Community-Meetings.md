@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Notes
 - Scarf.sh, How it can help to visualize and analyze how harbor is used. Related [PR#19725 ](https://github.com/goharbor/harbor/pull/19725) 
+- https://join.slack.com/t/scarf-community/shared_invite/zt-2c5nghmlj-f6vRqHyh1Y0NXJAdg~mN0w
 - 
 
 
