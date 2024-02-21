@@ -30,7 +30,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - https://join.slack.com/t/scarf-community/shared_invite/zt-2c5nghmlj-f6vRqHyh1Y0NXJAdg~mN0w
 - Terraform Documentation
 - Harbor Operator --> Community outreach @Orlin
-
+- LFX Mentorship Update candidate selection.
+- 2.11 > probably delay > [PR Discussion](https://github.com/goharbor/community/blob/db340bf9b6d56fb94c9fb6484a4d04e4540fe497/proposals/new/sbom_gen_scan.md)
 
 ## Feb 07, 2024
 ### Attendees
