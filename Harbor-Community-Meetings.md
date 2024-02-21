@@ -25,7 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Notes
-- Scarf.sh, How it can help to visualize and analyze how harbor is used. 
+- Scarf.sh, How it can help to visualize and analyze how harbor is used. Related PRs https://github.com/goharbor/harbor/pull/19725
 - 
 
 
