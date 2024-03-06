@@ -28,9 +28,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin - 2.11 status update
   - Working on the SBOM feature, Support the Distribution spec v1.1.
   - delayed about 3 weeks. Target FC Date: move from 18 Mar to 08 Apr
+- discussion on `registry.goharbor.io` 
 - Issue Discussion
   - [#20088](https://github.com/goharbor/harbor/issues/20088) (Notes, )
-- discussion on `registry.goharbor.io` 
 
 ## Feb 21, 2024
 ### Attendees
