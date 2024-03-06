@@ -29,6 +29,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin - 2.11 status update
   - Working on the SBOM feature, Support the Distribution spec v1.1.
   - delayed about 3 weeks. Target FC Date: move from 18 Mar to 08 Apr
+  - [PRs](https://github.com/goharbor/harbor/pulls?q=is%3Apr+SBOM)
 - Updates from the LFX
   - Harbor CLI (Quick Roadmap, initial release, Aman onboarded)
   - Harbor Satellite (Kick-off meeting watch recording, Slack Group, ) 
