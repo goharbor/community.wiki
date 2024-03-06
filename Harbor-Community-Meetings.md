@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Jiaolin Yang] - Broadcom
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Notes
 - Jiaolin - 2.11 status update
