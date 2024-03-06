@@ -34,6 +34,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - discussion on `registry.goharbor.io` 
 - Issue Discussion
   - [#20088](https://github.com/goharbor/harbor/issues/20088) (Notes, )
+  - PR Add option to store IP-Addresses and/or user-agents details in audit logs [#19725](https://github.com/goharbor/harbor/pull/19725)
+ 
 
 ## Feb 21, 2024
 ### Attendees
