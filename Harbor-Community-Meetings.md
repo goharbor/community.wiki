@@ -19,13 +19,14 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 
-## Mar 05, 2024
+## Mar 06, 2024
 ### Attendees
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes
  - Issue Discussion
  - [#20088](https://github.com/goharbor/harbor/issues/20088) (Notes, )
+ - discussion on `registry.goharbor.io` 
 
 ## Feb 21, 2024
 ### Attendees
