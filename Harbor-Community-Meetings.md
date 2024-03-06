@@ -22,11 +22,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## Mar 06, 2024
 ### Attendees
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Jiaolin Yang] - Broadcom
 
 ### Notes
- - Issue Discussion
- - [#20088](https://github.com/goharbor/harbor/issues/20088) (Notes, )
- - discussion on `registry.goharbor.io` 
+- Jiaolin - 2.11 status update
+  - Working on the SBOM feature, Support the Distribution spec v1.1.
+  - delayed about 3 weeks. Target FC Date: move from 18 Mar to 08 Apr
+- Issue Discussion
+  - [#20088](https://github.com/goharbor/harbor/issues/20088) (Notes, )
+- discussion on `registry.goharbor.io` 
 
 ## Feb 21, 2024
 ### Attendees
