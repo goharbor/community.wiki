@@ -23,14 +23,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Jiaolin Yang] - Broadcom
-- Orlin Vasilev - Still happily unemployed! :)
+- [Orlin Vasilev - Still happily unemployed! :)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
-Notes
- - Orlin - no update :D
+
 ### Notes, Update, Topics
 - Jiaolin - 2.11 status update
 - Shengwen - registry.goharbor.io credentials. 
+- Orlin - KubeCon, no update :D
 
 ## Mar 20, 2024
 Community call skipped-
