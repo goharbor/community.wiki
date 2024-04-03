@@ -25,8 +25,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - Broadcom
 
 ### Notes, Update, Topics
-- ...
-- ... 
+- Jiaolin - 2.11 status update
+- Shengwen - registry.goharbor.io credentials. 
 
 ## Mar 20, 2024
 Community call skipped-
