@@ -32,7 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - as there were two maintainers to attend KubeCon which cause to delay the release about 1 week. FC Date: move from 08 Apr to 15 Apr.
 - Shengwen - registry.goharbor.io credentials. 
 - Orlin - KubeCon, no update :D
-
+- Damian Leon - Vergin Media O2 UK - login logs! - to open issue
 ## Mar 20, 2024
 Community call skipped-
 Meet us at the KubeCon in Paris.
