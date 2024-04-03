@@ -29,7 +29,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Notes, Update, Topics
 - Jiaolin - 2.11 status update
-  - as we have two maintainer to attend KubeCon which cause to delay the release about 1 week. FC Date: move from 08 Apr to 15 Apr.
+  - as there were two maintainers to attend KubeCon which cause to delay the release about 1 week. FC Date: move from 08 Apr to 15 Apr.
 - Shengwen - registry.goharbor.io credentials. 
 - Orlin - KubeCon, no update :D
 
