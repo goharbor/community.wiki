@@ -32,7 +32,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Release Updates 2.11
 - @Vadim - Analytics to the goharbor.io website, [PR544](https://github.com/goharbor/website/pull/544)
 - @Rodolfo Onboarding and Building from source
-
+- @Vadim, Updates from LFX mentorship program
+- @Vadim, Harbor CLI
+- @Vadim, Harbor Satellite
 
 
 ## Apr 03, 2024
