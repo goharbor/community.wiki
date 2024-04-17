@@ -26,7 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Rodolfo Sanchez](https://github.com/dolfolife)
-
+- [Florian Blampey](https://github.com/flbla) - SNCF
 
 ### Notes, Update, Topics
 - Jiaolin - Release Updates 2.11, GA will be second half of May. https://github.com/orgs/goharbor/projects/1
