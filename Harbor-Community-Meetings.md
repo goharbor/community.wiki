@@ -25,6 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - Broadcom
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Rodolfo Sanchez](https://github.com/dolfolife)
 
 
 ### Notes, Update, Topics
