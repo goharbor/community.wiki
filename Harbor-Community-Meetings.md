@@ -38,7 +38,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin - China Labour Day Holiday (May 1 - May 5). Beijing team will be offline during that time.
 - Jiaolin - KubeCon China 2024 (Hongkong) - https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/
   - CFP Closes: Sunday, May 5 at 11:59 pm China Standard Time (UTC +8)
-
+- Orlix - May 1 we cancel the community meeting
 
 ## Apr 03, 2024
 
