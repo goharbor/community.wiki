@@ -29,8 +29,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ### Notes, Update, Topics
-- Release Updates
-- Analytics to Website [PR544](https://github.com/goharbor/website/pull/544)
+- Release Updates 2.11
+- Analytics to the goharbor.io website, [PR544](https://github.com/goharbor/website/pull/544)
 
 
 ## Apr 03, 2024
