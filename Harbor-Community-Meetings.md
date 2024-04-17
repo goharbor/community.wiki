@@ -35,6 +35,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - @Vadim, Updates from LFX mentorship program
 - @Vadim, Harbor CLI
 - @Vadim, Harbor Satellite
+- China Labour Day Holiday (May 1 - May 5). Beijing team will be offline during that time.
 
 
 ## Apr 03, 2024
