@@ -29,13 +29,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ### Notes, Update, Topics
-- Release Updates 2.11, GA plan for mid May.
+- Jiaolin - Release Updates 2.11, GA will be second half of May. https://github.com/orgs/goharbor/projects/1
 - @Vadim - Analytics to the goharbor.io website, [PR544](https://github.com/goharbor/website/pull/544)
 - @Rodolfo Onboarding and Building from source
 - @Vadim, Updates from LFX mentorship program
 - @Vadim, Harbor CLI
 - @Vadim, Harbor Satellite
-- China Labour Day Holiday (May 1 - May 5). Beijing team will be offline during that time.
+- Jiaolin - China Labour Day Holiday (May 1 - May 5). Beijing team will be offline during that time.
 
 
 ## Apr 03, 2024
