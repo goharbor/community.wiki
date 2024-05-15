@@ -25,6 +25,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Jiaolin Yang] - Broadcom
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - [Prasanth Bupd](https://github.com/bupd)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Notes, Update, Topics
 
