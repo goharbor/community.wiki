@@ -18,6 +18,19 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## May 15, 2024
+
+### Attendees
+- [Orlin Vasilev](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
+
+### Notes, Update, Topics
+
+### Discussions
+- Orlix 
+  - KubeCon China CfP and benefits
+  - KubeCon NA CfP and benefits
+
+
 ## Apr 17, 2024
 
 ### Attendees
