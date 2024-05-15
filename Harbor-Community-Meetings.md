@@ -36,6 +36,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Rancher Live Harbor Vadim and Yan?
 - Jiaolin 
   - The v2.11 RC1 will be out soon. Maybe by this week.
+    - Inform Orlix when release to notify the community!
 
 
 ## Apr 17, 2024
