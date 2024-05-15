@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Jiaolin Yang] - Broadcom
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
+- [Prasanth Bupd](https://github.com/bupd)
 
 ### Notes, Update, Topics
 
