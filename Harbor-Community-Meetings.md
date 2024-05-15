@@ -34,6 +34,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - KubeCon China CfP and benefits
   - KubeCon NA CfP and benefits
   - Rancher Live Harbor Vadim and Yan?
+- Jiaolin 
+  - The v2.11 RC1 will be out soon. Maybe by this week.
 
 
 ## Apr 17, 2024
