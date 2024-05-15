@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 - [Orlin Vasilev](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
+- [Jiaolin Yang] - Broadcom
 
 ### Notes, Update, Topics
 
