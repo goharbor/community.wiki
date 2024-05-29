@@ -30,7 +30,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 
 ### Discussions
-- https://github.com/goharbor/harbor/issues/20076
+- [Robot account possible permissions are too limited #20076
+](https://github.com/goharbor/harbor/issues/20076)
 
 ## May 15, 2024
 
