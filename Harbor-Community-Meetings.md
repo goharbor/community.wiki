@@ -30,6 +30,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 - Jiaolin 
   - The v2.11 RC1 out on May 17th. Preparing the RC2
+  - We are asking the community to run some testing of features and workflows.
 
 ### Discussions
 - [Robot account possible permissions are too limited #20076
