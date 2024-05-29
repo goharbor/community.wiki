@@ -35,6 +35,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - We are asking the community to run some testing of features and workflows.
 - KubeCon Hong Kong, (Harbor will be present with maintainers track, and lighting talk 
 - @Vadim, updates from LFX mentorship program, 
+- kubelet image credential provider
+
 
 ### Discussions
 - [Robot account possible permissions are too limited #20076
