@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Prasanth Bupd](https://github.com/bupd)
+- [Bishal Das](https://github.com/bishal7679)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes, Update, Topics
