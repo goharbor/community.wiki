@@ -18,6 +18,20 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+
+## June 12, 2024
+
+### Attendees
+- [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
+
+### Notes, Update, Topics
+
+### Discussions
+ - Orlix - adopt Pulumi provider for Harbor and nominate Engin as maintainer - https://lists.cncf.io/g/cncf-harbor-maintainers/topic/pulumi_provider_for_harbor/106519285
+
+
+
+
 ## May 29, 2024
 
 ### Attendees
