@@ -31,11 +31,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 - [KubeCon China 2024 HongKong](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) 
   - Harbor has maintainer track session and one CFP accepted.
-- 2.9.4 and 2.10.3 Release with fixes. 
+
 
 ### Discussions
  - Orlix - adopt Pulumi provider for Harbor and nominate Engin as maintainer - https://lists.cncf.io/g/cncf-harbor-maintainers/topic/pulumi_provider_for_harbor/106519285
-
+- 2.9.4 and 2.10.3 Release with fixes. 
 
 
 
