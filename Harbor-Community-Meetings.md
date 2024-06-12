@@ -24,9 +24,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
-- [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
+- Jiaolin Yang (Broadcom)
 
 ### Notes, Update, Topics
+- [KubeCon China 2024 HongKong](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) 
+  - Harbor has maintainer tracker session and on CFP accepted.
 
 ### Discussions
  - Orlix - adopt Pulumi provider for Harbor and nominate Engin as maintainer - https://lists.cncf.io/g/cncf-harbor-maintainers/topic/pulumi_provider_for_harbor/106519285
