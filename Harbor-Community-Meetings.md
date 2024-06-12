@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Jiaolin Yang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
