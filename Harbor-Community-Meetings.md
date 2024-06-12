@@ -36,7 +36,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussions
  - Orlix - adopt Pulumi provider for Harbor and nominate Engin as maintainer - https://lists.cncf.io/g/cncf-harbor-maintainers/topic/pulumi_provider_for_harbor/106519285
 - 2.9.4 and 2.10.3 Release with fixes. 
-
+- Multiple Visibility Levels and enforcement Levels for Projects [#242](https://github.com/goharbor/community/pull/242)
+ 
 
 
 ## May 29, 2024
