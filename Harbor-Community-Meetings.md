@@ -28,6 +28,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes, Update, Topics
+- Planning 2.12.0 
+  - start to label the issues for 2.12.0. Plan to get the list finalized around July 12th.
 
 
 ### Discussions
