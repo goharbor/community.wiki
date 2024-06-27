@@ -26,6 +26,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Jiaolin Yang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Joan Miquel Luque](https://github.com/xoanmi) - [Dynatrace](https://www.dynatrace.com)
+- [Carlos Vega](https://github.com/cvegagimenez) - [Dynatrace](https://www.dynatrace.com) 
 
 ### Notes, Update, Topics
 - Planning 2.12.0 
