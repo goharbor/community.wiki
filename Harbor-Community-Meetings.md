@@ -19,12 +19,15 @@ You can find slides of previous meetings on [GitHub](https://github.com/goharbor
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
 ## July 10, 2024
+
+### Attendees
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Jiaolin Yang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Carlos Vega](https://github.com/cvegagimenez) - [Dynatrace](https://www.dynatrace.com) 
 - [Prasanth Bupd](https://github.com/bupd)
+
 ### Notes, Update, Topics
 - Harbor Satellite, Presentation of results LFX mentorship program by Roald Brunell. 
 
