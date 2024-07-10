@@ -26,7 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Carlos Vega](https://github.com/cvegagimenez) - [Dynatrace](https://www.dynatrace.com) 
 - [Prasanth Bupd](https://github.com/bupd)
 ### Notes, Update, Topics
-- 
+- Harbor Satellite, Presentation of results LFX mentorship program by Roald Brunell. 
 
 ### Discussions
 - 
