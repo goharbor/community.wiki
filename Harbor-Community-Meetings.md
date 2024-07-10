@@ -18,6 +18,19 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## July 10, 2024
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
+- Jiaolin Yang (Broadcom)
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Carlos Vega](https://github.com/cvegagimenez) - [Dynatrace](https://www.dynatrace.com) 
+### Notes, Update, Topics
+- 
+
+### Discussions
+- 
+
+
 ## June 26, 2024
 
 ### Attendees
