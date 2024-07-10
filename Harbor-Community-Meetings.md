@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin Yang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Carlos Vega](https://github.com/cvegagimenez) - [Dynatrace](https://www.dynatrace.com) 
+- [Prasanth Bupd](https://github.com/bupd)
 ### Notes, Update, Topics
 - 
 
