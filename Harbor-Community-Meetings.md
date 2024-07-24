@@ -26,12 +26,16 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin Yang (Broadcom)
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - [Jim](https://github.com/njucjc) - [Alibaba Cloud]
-
+- Robert Illing - Mirantis
+- Slava Lysunkin - Mirantis
+- Brad Fewster - Mirantis
 
 ### Notes, Update, Topics
 - Jim - Replication support acr ee (https://github.com/goharbor/harbor/pull/19658)
 
 ### Discussions
+- new people intros/Mirantis
+- KubeCon NA SLC - Project update ideas
 
 ## July 10, 2024
 
