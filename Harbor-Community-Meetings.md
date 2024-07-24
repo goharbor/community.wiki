@@ -27,7 +27,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 
 ### Notes, Update, Topics
-- [support acr ee](https://github.com/goharbor/harbor/pull/19658)
+- [Jim] Replication support ACR EE (https://github.com/goharbor/harbor/pull/19658)
 
 ### Discussions
 
