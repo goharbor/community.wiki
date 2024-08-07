@@ -21,6 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## August 7, 2024
 ### Attendees
 - Jiaolin Yang (Broadcom)
+- Yan Wang (Broadcom)
 
 ### Notes, Update, Topics
 - Status update for [v2.12](https://github.com/orgs/goharbor/projects/1#column-19954948)
@@ -33,6 +34,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Seeking for help reviewing the UI PRs
   - https://github.com/goharbor/harbor/pull/20794
   - https://github.com/goharbor/harbor/pull/20810
+
+- Discuss the release cycle of terraform harbor
 
 ### Discussions
 - Should we align releases of Harbor subprojects (like Terraform provider) to Harbor core releases ? How to handle new Harbor features in subprojects ?
