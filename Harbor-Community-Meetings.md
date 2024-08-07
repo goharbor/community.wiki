@@ -44,6 +44,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - Latest version of the harbor terraform provider is [v3.10.15](https://github.com/goharbor/terraform-provider-harbor/releases/tag/v3.10.15)
 - Seeking for help maintaining the replication adapters
   - https://github.com/goharbor/harbor/wiki/Harbor-Replicaiton-Adapter-Owner
+- Status of issue adding [client IP address in the Audit Logs](https://github.com/goharbor/harbor/pull/19725) and Audit log capability refactoring - Do we have any blockers here? Would be happy to help [Ankur]
 
 ## July 24, 2024
 
