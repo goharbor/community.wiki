@@ -20,8 +20,17 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## August 7, 2024
 ### Attendees
+- Jiaolin Yang (Broadcom)
 
 ### Notes, Update, Topics
+- Status update for [v2.12](https://github.com/orgs/goharbor/projects/1#column-19954948)
+  - Risks to reach the original FC date 26 Aug. Probably delay 1-2 weeks.
+    - Beijing Maintainers will attend the [KubeCon HK 2024](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) in week of Aug 19.
+    - No UI expert to work on [20811](https://github.com/goharbor/harbor/issues/20811) for planned feature [Enhance proxy-cache feature to limit the bandwidth to pull image from upstream](https://github.com/goharbor/harbor/issues/20589)
+
+- Seeking for help reviewing the UI PR - https://github.com/goharbor/harbor/pull/20794
+
+### Discussions
 - Should we align releases of Harbor subprojects (like Terraform provider) to Harbor core releases ? How to handle new Harbor features in subprojects ?
   - Latest version of the harbor terraform provider is [v3.10.15](https://github.com/goharbor/terraform-provider-harbor/releases/tag/v3.10.15)
 
