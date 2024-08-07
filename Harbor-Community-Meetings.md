@@ -41,6 +41,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussions
 - Should we align releases of Harbor subprojects (like Terraform provider) to Harbor core releases ? How to handle new Harbor features in subprojects ?
   - Latest version of the harbor terraform provider is [v3.10.15](https://github.com/goharbor/terraform-provider-harbor/releases/tag/v3.10.15)
+- Seeking for help maintaining the replication adapters
+  - https://github.com/goharbor/harbor/wiki/Harbor-Replicaiton-Adapter-Owner
 
 ## July 24, 2024
 
