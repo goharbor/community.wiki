@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin Yang (Broadcom)
 - Yan Wang (Broadcom)
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
+- Ankur Kothiwal (CERN)
 
 ### Notes, Update, Topics
 - Status update for [v2.12](https://github.com/orgs/goharbor/projects/1#column-19954948)
