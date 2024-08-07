@@ -28,6 +28,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - Beijing Maintainers will attend the [KubeCon HK 2024](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) in week of Aug 19.
     - No UI expert to work on [20811](https://github.com/goharbor/harbor/issues/20811) for planned feature [Enhance proxy-cache feature to limit the bandwidth to pull image from upstream](https://github.com/goharbor/harbor/issues/20589)
 
+- Plan to release patch release 2.11.1 in week of Aug 19th
+
 - Seeking for help reviewing the UI PRs
   - https://github.com/goharbor/harbor/pull/20794
   - https://github.com/goharbor/harbor/pull/20810
