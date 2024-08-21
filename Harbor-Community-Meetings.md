@@ -23,6 +23,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Jiaolin Yang (Broadcom)
 - Orlin Vasilev (SUSE)
 - Daniel Jiang (Broadcom)
+- Chris Girard - Mirantis
 
 ### Notes, Update, Topics
 - Patch 2.11.1 release GAed
@@ -40,6 +41,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Ankur Kothiwal (CERN)
 - Steven Zou (Broadcom)
+- Chris Girard - Mirantis
 
 ### Notes, Update, Topics
 - Status update for [v2.12](https://github.com/orgs/goharbor/projects/1#column-19954948)
@@ -72,6 +74,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Robert Illing - Mirantis
 - Slava Lysunkin - Mirantis
 - Brad Fewster - Mirantis
+- Chris Girard - Mirantis
 
 ### Notes, Update, Topics
 - Jim - Replication support acr ee (https://github.com/goharbor/harbor/pull/19658)
