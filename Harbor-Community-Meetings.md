@@ -18,6 +18,19 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## August 21, 2024
+### Attendees
+- Jiaolin Yang (Broadcom)
+
+### Notes, Update, Topics
+- Patch 2.11.1 release GAed
+
+- No UI expert in the group. Seeking for help reviewing the UI PRs
+  - https://github.com/goharbor/harbor/pull/20794
+  - https://github.com/goharbor/harbor/pull/20810
+
+### Discussions
+
 ## August 7, 2024
 ### Attendees
 - Jiaolin Yang (Broadcom)
@@ -45,20 +58,6 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Seeking for help maintaining the replication adapters
   - https://github.com/goharbor/harbor/wiki/Harbor-Replicaiton-Adapter-Owner
 - Status of issue adding [client IP address in the Audit Logs](https://github.com/goharbor/harbor/pull/19725) and Audit log capability refactoring - Do we have any blockers here? Would be happy to help [Ankur]
-
-## August 7, 2024
-### Attendees
-- Jiaolin Yang (Broadcom)
-
-### Notes, Update, Topics
-- Patch 2.11.1 release GAed
-
-- No UI expert in the group. Seeking for help reviewing the UI PRs
-  - https://github.com/goharbor/harbor/pull/20794
-  - https://github.com/goharbor/harbor/pull/20810
-
-
-### Discussions
 
 ## July 24, 2024
 
