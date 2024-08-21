@@ -22,6 +22,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Jiaolin Yang (Broadcom)
 - Orlin Vasilev (SUSE)
+- Daniel Jiang (Broadcom)
 
 ### Notes, Update, Topics
 - Patch 2.11.1 release GAed
