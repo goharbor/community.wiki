@@ -46,6 +46,20 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - https://github.com/goharbor/harbor/wiki/Harbor-Replicaiton-Adapter-Owner
 - Status of issue adding [client IP address in the Audit Logs](https://github.com/goharbor/harbor/pull/19725) and Audit log capability refactoring - Do we have any blockers here? Would be happy to help [Ankur]
 
+## August 7, 2024
+### Attendees
+- Jiaolin Yang (Broadcom)
+
+### Notes, Update, Topics
+- Patch 2.11.1 release GAed
+
+- No UI expert in the group. Seeking for help reviewing the UI PRs
+  - https://github.com/goharbor/harbor/pull/20794
+  - https://github.com/goharbor/harbor/pull/20810
+
+
+### Discussions
+
 ## July 24, 2024
 
 ### Attendees
