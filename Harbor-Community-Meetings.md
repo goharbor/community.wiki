@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin Vasilev (SUSE)
 - Daniel Jiang (Broadcom)
 - Chris Girard - Mirantis
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes, Update, Topics
 - Patch 2.11.1 release GAed
@@ -33,6 +34,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - https://github.com/goharbor/harbor/pull/20810
 
 ### Discussions
+- https://github.com/goharbor/harbor/issues/20505
 
 ## August 7, 2024
 ### Attendees
