@@ -21,7 +21,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## September 04, 2024
 ### Attendees
 - Yan Wang (Broadcom)
-
+- Daniel Jiang (Broadcom)
 ### Notes, Update, Topics
 - Transfer the harbor-trivy-adapter from aquasecurity to harbor.
 - Call for review https://github.com/goharbor/community/pull/249
