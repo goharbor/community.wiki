@@ -20,19 +20,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## September 04, 2024
 ### Attendees
-- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
-
-### Notes, Update
-
-### Discussions
-
-## September 04, 2024
-### Attendees
 - Yan Wang (Broadcom)
 - Daniel Jiang (Broadcom)
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+
 ### Notes, Update, Topics
 - Transfer the harbor-trivy-adapter from aquasecurity to harbor.
 - Call for review https://github.com/goharbor/community/pull/249
+
+### Discussions
 
 ## August 21, 2024
 ### Attendees
