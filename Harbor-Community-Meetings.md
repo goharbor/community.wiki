@@ -36,6 +36,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussions
 - 2.12 Release date, no GA date, feature completed gate should be reached around the end of September.
 - Pending UI Review. https://github.com/goharbor/harbor/pull/20873
+- Community Proposal for https://github.com/goharbor/harbor/pull/19725
 
 ## August 21, 2024
 ### Attendees
