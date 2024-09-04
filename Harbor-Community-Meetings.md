@@ -26,7 +26,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Miner Yang (Broadcom)
 
 ### Notes, Update, Topics
-- Transfer the harbor-trivy-adapter from aquasecurity to harbor.
+- Transfer the [harbor-scanner-trivy](https://github.com/aquasecurity/harbor-scanner-trivy) from aquasecurity to harbor.
+  -  Lead, Daniel Jiang
 - Call for review https://github.com/goharbor/community/pull/249
 
 ### Discussions
