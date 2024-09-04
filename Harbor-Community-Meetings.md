@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Miner Yang (Broadcom)
 - Chris Girard - Mirantis
 - Steven Ren (Broadcom)
+- Mate Hajnal (Red Hat)
 
 ### Notes, Update, Topics
 - Transfer the [harbor-scanner-trivy](https://github.com/aquasecurity/harbor-scanner-trivy) from aquasecurity to harbor.
