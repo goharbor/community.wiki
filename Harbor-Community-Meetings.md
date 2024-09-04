@@ -32,6 +32,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Call for review https://github.com/goharbor/community/pull/249
 
 ### Discussions
+- 2.12 Release date, no GA date, feature completed gate should be reached around the end of September.
+- Pending UI Review. 
 
 ## August 21, 2024
 ### Attendees
