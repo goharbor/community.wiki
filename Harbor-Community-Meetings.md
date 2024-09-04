@@ -18,9 +18,17 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## September 04, 2024
+### Attendees
+- Yan Wang (Broadcom)
+
+### Notes, Update, Topics
+- Transfer the harbor-trivy-adapter from aquasecurity to harbor.
+
 ## August 21, 2024
 ### Attendees
 - Jiaolin Yang (Broadcom)
+- Yan Wang (Broadcom)
 - Orlin Vasilev (SUSE)
 - Daniel Jiang (Broadcom)
 - Chris Girard - Mirantis
