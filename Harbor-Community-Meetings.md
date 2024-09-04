@@ -27,6 +27,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Chris Girard - Mirantis
 - Steven Ren (Broadcom)
 - Mate Hajnal (Red Hat)
+- [Frank kung (Tencent)](https://github.com/kofj)
 
 ### Notes, Update, Topics
 - Transfer the [harbor-scanner-trivy](https://github.com/aquasecurity/harbor-scanner-trivy) from aquasecurity to harbor.
@@ -46,6 +47,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daniel Jiang (Broadcom)
 - Chris Girard - Mirantis
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+
 
 ### Notes, Update, Topics
 - Patch 2.11.1 release GAed
