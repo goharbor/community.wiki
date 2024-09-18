@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
 - Steven Ren (Broadcom)
+- Chris Girard (Mirantis)
 
 ### Notes, Update, Topics
 - Trivy Adapter's repo has been forked to goharbor org:[https://github.com/goharbor/harbor-scanner-trivy](https://github.com/goharbor/harbor-scanner-trivy), issues will be opened under harbor's repo.
@@ -37,7 +38,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daniel Jiang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - Miner Yang (Broadcom)
-- Chris Girard - Mirantis
+- Chris Girard (Mirantis)
 - Steven Ren (Broadcom)
 - Mate Hajnal (Red Hat)
 - [Frank kung (Tencent)](https://github.com/kofj)
@@ -58,7 +59,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Yan Wang (Broadcom)
 - Orlin Vasilev (SUSE)
 - Daniel Jiang (Broadcom)
-- Chris Girard - Mirantis
+- Chris Girard (Mirantis)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 
 
@@ -79,7 +80,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Ankur Kothiwal (CERN)
 - Steven Zou (Broadcom)
-- Chris Girard - Mirantis
+- Chris Girard (Mirantis)
 
 ### Notes, Update, Topics
 - Status update for [v2.12](https://github.com/orgs/goharbor/projects/1#column-19954948)
