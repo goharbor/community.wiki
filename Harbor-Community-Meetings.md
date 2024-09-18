@@ -30,7 +30,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 - Trivy Adapter's repo has been forked to goharbor org:[https://github.com/goharbor/harbor-scanner-trivy](https://github.com/goharbor/harbor-scanner-trivy), issues will be opened under harbor's repo.
 ### Discussions
-- National Holiday in China in Oct 2nd, how do we cancel it?
+- National Holiday in China in Oct 2nd, Vadim will host for the next meeting. 
 - v2.13 planning using just wiki and labels instead of project board?
 
 ## September 04, 2024
