@@ -20,6 +20,14 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ## September 04, 2024
 ### Attendees
+- Daniel Jiang (Broadcom)
+### Notes, Update, Topics
+- Trivy Adapter's repo has been forced to goharbor org:[https://github.com/goharbor/harbor-scanner-trivy](https://github.com/goharbor/harbor-scanner-trivy)
+### Discussions
+- 
+
+## September 04, 2024
+### Attendees
 - Yan Wang (Broadcom)
 - Daniel Jiang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
