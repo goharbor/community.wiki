@@ -13,6 +13,7 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 
 **Recordings**: [YouTube Playlist for Harbor Community Meetings](https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
 
+**Latest Release plans**:https://github.com/goharbor/harbor/wiki/Release-plans
 
 This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
