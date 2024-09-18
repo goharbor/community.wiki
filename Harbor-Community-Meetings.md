@@ -22,6 +22,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Daniel Jiang (Broadcom)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+- [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
+
 ### Notes, Update, Topics
 - Trivy Adapter's repo has been forced to goharbor org:[https://github.com/goharbor/harbor-scanner-trivy](https://github.com/goharbor/harbor-scanner-trivy), issues will be opened under harbor's repo.
 ### Discussions
