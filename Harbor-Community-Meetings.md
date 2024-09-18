@@ -32,6 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussions
 - National Holiday in China in Oct 2nd, Vadim will host for the next meeting. 
 - v2.13 planning using just wiki and labels instead of project board?
+- Vadim/Orlin is moving the demo.goharbor.io to AWS environment, current environment is refreshed every 2 days to a clean state. 
 
 ## September 04, 2024
 ### Attendees
