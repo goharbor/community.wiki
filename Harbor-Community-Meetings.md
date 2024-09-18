@@ -18,13 +18,14 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
-## September 04, 2024
+## September 18, 2024
 ### Attendees
 - Daniel Jiang (Broadcom)
 ### Notes, Update, Topics
 - Trivy Adapter's repo has been forced to goharbor org:[https://github.com/goharbor/harbor-scanner-trivy](https://github.com/goharbor/harbor-scanner-trivy)
 ### Discussions
-- 
+- National Holiday in China in Oct 2nd, how do we cancel it?
+- v2.13 planning using just wiki and labels instead of project board?
 
 ## September 04, 2024
 ### Attendees
