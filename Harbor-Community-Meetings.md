@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ### Notes, Update, Topics
+- New Demo Environment > We need to set an A-record pointing to (tbd) x.x.x.x
 
 ### Discussions
 
