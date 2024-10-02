@@ -24,11 +24,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
+- Mate Hajnal (Redhat)
 - Steven Ren (Broadcom)
 
 
 ### Notes, Update, Topics
 - New Demo Environment > We need to set an A-record pointing to (tbd) x.x.x.x
+- Beego update on 2.11 (cherry-picking Miner Yang) https://github.com/advisories/GHSA-r6qh-j42j-pw64
 
 ### Discussions
 
