@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 - New Demo Environment > We need to set an A-record pointing to (tbd) x.x.x.x
 - Beego update on 2.11 (cherry-picking Miner Yang) https://github.com/advisories/GHSA-r6qh-j42j-pw64
+- Extending Immutability Tags -> https://github.com/goharbor/harbor/issues/20989
 
 ### Discussions
 
