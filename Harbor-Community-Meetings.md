@@ -30,6 +30,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Notes, Update, Topics
 - As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.
+  -  RC1 -> ~25th October
+- Discussion and Ideas for Release 2.13 -> https://github.com/goharbor/harbor/discussions/21054
 - Deleting the following repositories
     - https://github.com/goharbor/website-gcar-update
     - https://github.com/goharbor/cve-notification
