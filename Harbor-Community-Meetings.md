@@ -27,12 +27,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Notes, Update, Topics
 - As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.en
 - Deleting the following repositories
-
-https://github.com/goharbor/website-gcar-update
-
-https://github.com/goharbor/cve-notification
-
-https://github.com/goharbor/harbor-loongson
+    - https://github.com/goharbor/website-gcar-update
+    - https://github.com/goharbor/cve-notification
+    - https://github.com/goharbor/harbor-loongson
 
 ### Discussions
 - What's the test status by other maintainers?
