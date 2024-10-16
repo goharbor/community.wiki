@@ -27,6 +27,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Mate Hajnal](https://github.com/hajnalmt) - [Red Hat](https://www.redhat.com/)
+- Steven Ren (Broadcom)
 
 ### Notes, Update, Topics
 - As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.
