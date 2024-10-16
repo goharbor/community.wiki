@@ -23,6 +23,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 - Yan Wang (Broadcom)
 - Daniel Jiang (Broadcom)
+- [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
+
 
 ### Notes, Update, Topics
 - As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.
