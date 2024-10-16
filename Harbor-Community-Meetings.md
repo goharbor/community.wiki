@@ -33,7 +33,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussions
 - What's the test status by other maintainers?
-- The purpose for test with Distribution v3?
+- Question for Vadim:  The purpose for test with Distribution v3?
 
 
 ## October 2, 2024
