@@ -27,21 +27,23 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Mate Hajnal](https://github.com/hajnalmt) - [Red Hat](https://www.redhat.com/)
-- Steven Ren (Broadcom)
 
 ### Notes, Update, Topics
 - As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.
   -  RC1 -> ~25th October
-- Discussion and Ideas for Release 2.13 --> https://github.com/goharbor/harbor/discussions/21054
-- Upgrade Distribution V3, idea is the fork v2 until v3 mature. 
+- Discussion and Ideas for Release 2.13 -> https://github.com/goharbor/harbor/discussions/21054
 - Deleting the following repositories
     - https://github.com/goharbor/website-gcar-update
     - https://github.com/goharbor/cve-notification
     - https://github.com/goharbor/harbor-loongson
+- [Prasanth Bupd](https://github.com/bupd) --> PRs related UI
+    - https://github.com/goharbor/harbor/pull/21043 - fix overflow in vulnerability page.
+    - https://github.com/goharbor/harbor/pull/21033 - fix replication scrollbar.
 
 ### Discussions
 - [Daniel] What's the test status by other maintainers?
 - [Daniel] Question for Vadim:  The purpose for test with Distribution v3?
+- [[Prasanth Bupd](https://github.com/bupd)] Issue Discussion - Refresh Button Position --> https://github.com/goharbor/harbor/issues/19754 
 
 
 ## October 2, 2024
