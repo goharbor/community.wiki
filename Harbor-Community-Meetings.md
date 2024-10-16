@@ -25,15 +25,15 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daniel Jiang (Broadcom)
 
 ### Notes, Update, Topics
-- As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.en
+- As we have reached the FC milestone, please plan to allocate effort for testing the candidate build.
 - Deleting the following repositories
     - https://github.com/goharbor/website-gcar-update
     - https://github.com/goharbor/cve-notification
     - https://github.com/goharbor/harbor-loongson
 
 ### Discussions
-- What's the test status by other maintainers?
-- Question for Vadim:  The purpose for test with Distribution v3?
+- [Daniel] What's the test status by other maintainers?
+- [Daniel] Question for Vadim:  The purpose for test with Distribution v3?
 
 
 ## October 2, 2024
