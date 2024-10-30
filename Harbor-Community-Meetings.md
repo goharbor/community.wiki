@@ -24,6 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Yan Wang (Broadcom)
 - [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - Orlin Vasilev (SUSE)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 ### Notes, Update, Topics
 -
 
