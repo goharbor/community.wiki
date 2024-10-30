@@ -31,6 +31,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
 - Steven Ren(Broadcom)
 - Chris Girard (Mirantis)
+- [Prasanth Bupd](https://github.com/bupd) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes, Update, Topics
 - Version 2.12.0-rc1 has been released. Please try it out and report any issues. The general availability (GA) date is November 8.
