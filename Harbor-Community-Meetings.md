@@ -38,7 +38,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - KubeCon post
 - Harbor CLI first [release](https://github.com/goharbor/harbor-cli/releases/tag/v0.0.1) 🎉 → https://github.com/goharbor/harbor-cli/ 
 - Orlin - Migrate these meeting notes to hackmd.io
-- Thomas - Latest community meeting reports not available on Youtube (https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
+- Thomas - Latest community meeting records not available on Youtube (https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
 
 
 ## October 16, 2024
