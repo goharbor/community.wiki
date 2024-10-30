@@ -26,6 +26,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Orlin Vasilev (SUSE)
 - [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 - [Xavier Duthil](https://github.com/xavierduthil) - [OVHcloud](https://www.ovhcloud.com)
+- [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
+
 ### Notes, Update, Topics
 -
 
