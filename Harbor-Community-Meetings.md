@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Xavier Duthil](https://github.com/xavierduthil) - [OVHcloud](https://www.ovhcloud.com)
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Ankur Kothiwal (CERN)
+- [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
 
 ### Notes, Update, Topics
 - Harbor 2.12 release is on time
