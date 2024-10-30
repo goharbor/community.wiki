@@ -34,6 +34,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussions
 - KubeCon post
+- Harbor CLI first release 🎉
 - Orlin - Migrate these meeting notes to hackmd.io
 
 
