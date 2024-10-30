@@ -30,7 +30,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Ankur Kothiwal (CERN)
 
 ### Notes, Update, Topics
--
+- Harbor 2.12 release is on time
 
 ### Discussions
 - KubeCon post
