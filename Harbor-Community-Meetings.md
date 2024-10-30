@@ -38,6 +38,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussions
 - KubeCon post
 - Harbor CLI first [release](https://github.com/goharbor/harbor-cli/releases/tag/v0.0.1) 🎉 → https://github.com/goharbor/harbor-cli/ 
+   - please add a interop matrix with the harbor core
+   - let's create rc build before GA. 
+   - we may enhance the tests using the CLI for harbor core as well. 
 - Orlin - Migrate these meeting notes to hackmd.io
 - Thomas - Latest community meeting records not available on Youtube (https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
  - https://youtu.be/Gpul0oYeWsg
