@@ -38,7 +38,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
     - https://github.com/goharbor/harbor-loongson
 - [Prasanth Bupd](https://github.com/bupd) --> PRs related UI
     - https://github.com/goharbor/harbor/pull/21043 - fix overflow in vulnerability page.
-    - https://github.com/goharbor/harbor/pull/21033 - fix replication scrollbar.
+    - https://github.com/goharbor/harbor/pull/21033 - fix replication scrollbar. (merged)
 
 ### Discussions
 - [Daniel] What's the test status by other maintainers?
