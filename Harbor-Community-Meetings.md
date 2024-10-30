@@ -32,7 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Steven Ren(Broadcom)
 
 ### Notes, Update, Topics
-- Version 2.12.0 has been released. Please try it out and report any issues. The general availability (GA) date is November 8, provided no critical issues are found.
+- Version 2.12.0 has been released. Please try it out and report any issues. The general availability (GA) date is November 8.
 
 ### Discussions
 - KubeCon post
