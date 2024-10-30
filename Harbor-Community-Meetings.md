@@ -29,6 +29,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 - Ankur Kothiwal (CERN)
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
+- Steven Ren(Broadcom)
 
 ### Notes, Update, Topics
 - Harbor 2.12 release is on time
