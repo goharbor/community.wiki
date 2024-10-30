@@ -42,6 +42,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
  - https://youtu.be/Gpul0oYeWsg
 - Thomas - Harbor Operator future
 - Harbor & Docker Distribution V3, How to support both options 
+- [[Prasanth Bupd](https://github.com/bupd)] Issue Discussion - Refresh Button Position --> https://github.com/goharbor/harbor/issues/19754 
 
 ## October 16, 2024
 ### Attendees
