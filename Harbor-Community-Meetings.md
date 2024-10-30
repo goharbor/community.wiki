@@ -30,7 +30,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussions
 - KubeCon post
-
+- Orlin - Migrate these meeting notes to hackmd.io
 
 
 ## October 16, 2024
