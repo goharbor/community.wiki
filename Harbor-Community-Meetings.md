@@ -41,7 +41,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Thomas - Latest community meeting records not available on Youtube (https://www.youtube.com/playlist?list=PLgInP-D86bCwTC0DYAa1pgupsQIAWPomv)
  - https://youtu.be/Gpul0oYeWsg
 - Thomas - Harbor Operator future
-
+- Harbor & Docker Distribution V3, How to support both options 
 
 ## October 16, 2024
 ### Attendees
