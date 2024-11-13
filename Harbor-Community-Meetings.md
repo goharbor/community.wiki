@@ -22,6 +22,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## November 13, 2024
 ### Attendees
 - Daniel Jiang (Broadcom)
+- [Prasanth Bupd](https://github.com/bupd) - [8gears Container Registry](https://container-registry.com/)
+
 
 ### Notes, Update, Topics
 - v2.12.0 GAed!
