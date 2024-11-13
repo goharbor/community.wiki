@@ -24,7 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daniel Jiang (Broadcom)
 - [Prasanth Bupd](https://github.com/bupd) - [8gears Container Registry](https://container-registry.com/)
 - Steven Ren (Broadcom)
-
+- [Florian Blampey](https://github.com/flbla) - [SNCF](https://www.sncf.com/)
 
 ### Notes, Update, Topics
 - v2.12.0 GAed!
