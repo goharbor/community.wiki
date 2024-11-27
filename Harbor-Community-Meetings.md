@@ -28,6 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Daniel] v2.11.2 Released
 - [Daniel] ongoing releases v2.12.1, v2.13.0
   - https://github.com/goharbor/harbor/wiki/Release-plans
+- [Prasanth] - Revamp Copy Pull Command [PR #21155]( https://github.com/goharbor/harbor/pull/21155)
 
 ### Discussions
 - [Daniel] Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
