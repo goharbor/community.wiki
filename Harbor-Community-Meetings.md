@@ -44,6 +44,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Daniel] Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
     - How should we follow up?
 - [Vadim]  Upgrading the Demo Env + registry.goharbor.io - WIP - Update End of Nov.
+- (Retagged images no longer replicating after v2.11.1 upgrade #20897)[https://github.com/goharbor/harbor/issues/20897]
+ 
 
 ## November 13, 2024
 ### Attendees
