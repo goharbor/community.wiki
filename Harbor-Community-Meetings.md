@@ -36,7 +36,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Daniel] ongoing releases v2.12.1, v2.13.0
   - https://github.com/goharbor/harbor/wiki/Release-plans
 - [Prasanth] - Revamp Copy Pull Command [PR #21155]( https://github.com/goharbor/harbor/pull/21155)
-- (Retagged images no longer replicating after v2.11.1 upgrade)[https://github.com/goharbor/harbor/issues/20897]
+- [Retagged images no longer replicating after v2.11.1 upgrade](https://github.com/goharbor/harbor/issues/20897(
+
 
 ### Discussions
 - Orlix - Migrate Build infra to CNCF Cluster plan for January!
@@ -44,7 +45,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Daniel] Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
     - How should we follow up?
 - [Vadim]  Upgrading the Demo Env + registry.goharbor.io - WIP - Update End of Nov.
-- (Retagged images no longer replicating after v2.11.1 upgrade #20897)[https://github.com/goharbor/harbor/issues/20897]
+- (Retagged images no longer replicating after v2.11.1 upgrade #20897)[https://github.com/goharbor/harbor/issues/20897)
  
 
 ## November 13, 2024
