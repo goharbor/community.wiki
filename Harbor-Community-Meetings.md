@@ -30,6 +30,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Discussions
 - Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
+- Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
+    - How should we follow up?
 
 ## November 13, 2024
 ### Attendees
