@@ -28,6 +28,8 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
 - [Mate Hajnal](https://github.com/hajnalmt) - [Red Hat](https://www.redhat.com/)
 - [Xavier Duthil](https://github.com/xavierduthil) - [OVHcloud](https://www.ovhcloud.com)
+- [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
+
 
 ### Notes, Update, Topics
 - [Daniel] v2.11.2 Released
@@ -37,6 +39,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 ### Discussions
+- Orlix - Migrate Build infra to CNCF Cluster plan for January!
 - [Daniel] Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
 - [Daniel] Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
     - How should we follow up?
