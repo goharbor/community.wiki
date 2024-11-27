@@ -31,10 +31,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
   - https://github.com/goharbor/harbor/wiki/Release-plans
 - [Prasanth] - Revamp Copy Pull Command [PR #21155]( https://github.com/goharbor/harbor/pull/21155)
 
+
 ### Discussions
 - [Daniel] Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
 - [Daniel] Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
     - How should we follow up?
+- [Vadim]  Upgrading the Demo Env + registry.goharbor.io - WIP - Update End of Nov.
 
 ## November 13, 2024
 ### Attendees
