@@ -19,6 +19,18 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## November 27, 2024
+### Attendees
+- Daniel Jiang (Broadcom)
+
+### Notes, Update, Topics
+- v2.11.2 Released
+- ongoing releases v2.12.1, v2.13.0
+  - https://github.com/goharbor/harbor/wiki/Release-plans
+
+### Discussions
+- Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
+
 ## November 13, 2024
 ### Attendees
 - Daniel Jiang (Broadcom)
