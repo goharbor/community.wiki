@@ -26,7 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - [Prasanth Bupd](https://github.com/bupd) - [8gears Container Registry](https://container-registry.com/)
 - Steven Ren (Broadcom)
 - [Sergio Méndez](https://github.com/sergioarmgpl) - [8gears Container Registry](https://container-registry.com/)
-
+- [Mate Hajnal](https://github.com/hajnalmt) - [Red Hat](https://www.redhat.com/)
 
 ### Notes, Update, Topics
 - [Daniel] v2.11.2 Released
