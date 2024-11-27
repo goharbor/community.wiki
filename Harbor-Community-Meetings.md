@@ -24,13 +24,13 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Daniel Jiang (Broadcom)
 
 ### Notes, Update, Topics
-- v2.11.2 Released
-- ongoing releases v2.12.1, v2.13.0
+- [Daniel] v2.11.2 Released
+- [Daniel] ongoing releases v2.12.1, v2.13.0
   - https://github.com/goharbor/harbor/wiki/Release-plans
 
 ### Discussions
-- Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
-- Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
+- [Daniel] Disable some replication adapters by default? [issue link](https://github.com/goharbor/harbor/issues/21252)
+- [Daniel] Switch to hackmd for community meeting minutes: [issue link](https://github.com/goharbor/community/issues/236)
     - How should we follow up?
 
 ## November 13, 2024
