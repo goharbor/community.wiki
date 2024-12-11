@@ -22,8 +22,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ## December 11, 2024
 
 ### Attendees
-[Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
+- [Vadim Bauer](https://github.com/Vad1mo) - [8gears Container Registry](https://container-registry.com/)
 - Steven Ren (Broadcom)
+- [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 ### Notes, Update, Topics
 [Florian Blampey](https://github.com/flbla) : topic : https://github.com/goharbor/harbor/issues/21251#issuecomment-2510954527
 
