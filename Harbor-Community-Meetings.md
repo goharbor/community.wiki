@@ -26,6 +26,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 - Steven Ren (Broadcom)
 - [Orlin Vasilev - Orlix](https://github.com/OrlinVasilev) - [SUSE](https://www.suse.com/)
 - [Xavier Duthil](https://github.com/xavierduthil) - [OVHcloud](https://www.ovhcloud.com)
+- [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
 
 ### Notes, Update, Topics
 - [Florian Blampey](https://github.com/flbla) : topic : https://github.com/goharbor/harbor/issues/21251#issuecomment-2510954527
