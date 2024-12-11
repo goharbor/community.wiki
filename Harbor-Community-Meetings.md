@@ -28,7 +28,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 [Florian Blampey](https://github.com/flbla) : topic : https://github.com/goharbor/harbor/issues/21251#issuecomment-2510954527
 
 ### Discussions
-- Advanced Artifact Proxying -> Docker Hub has since Nov. lower pull limits. It makes it impossible to use k8s in combination with Docker Hub.  The expectation is that users will user Harbor more for this use case. There are quite a few issues with suggestion and bugs in that space. https://github.com/goharbor/harbor/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%2Fproxy-cache
+- Advanced Artifact Proxying -> Docker Hub has since Nov. lower pull limits. It makes it impossible to use k8s in combination with Docker Hub.  The expectation is that users will user Harbor more for this use case. There are quite a (few issues with suggestion)[https://github.com/goharbor/harbor/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%2Fproxy-cache] and bugs in that space. 
 
 ## November 27, 2024
 ### Attendees
