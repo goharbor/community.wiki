@@ -1,67 +1,10 @@
-# This page is discontinued and we are using HackMD for the notes on this address:
-https://hackmd.io/@harbor/r14BkYaOa
-
-For archived notes please scroll down!
-==================================================================================
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-
-
-
-
-
-
-
-
-
-
 # Harbor Community Meeting Agenda and Notes
 
 We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](https://www.worldtimebuddy.com/?qm=1&lid=1816670,1850207,2193733,2147714,12,2643743,100,5128581,5391959&h=1816670&date=2023-1-12&sln=21-22&hf=1). We use this meeting to communicate updates to the project, listen to feedback from the Harbor community, and also collect requirements/use cases for new features. Occasionally, we may also host adhoc meetings with a specific agenda. Use the calendar link below to add the recurring meeting to your calendar.
 
 **Meeting Link**: [https://zoom.us/j/734959521](https://zoom.us/j/734959521)
 
-**Meeting Agenda**: Read, comment, or add agenda items on the meeting notes down below.
+**Meeting Agenda**: Read, comment, or add agenda items on the meeting notes --> https://hackmd.io/@harbor/r14BkYaOa.
 
 **Calendar invite**: Get calendar invites to the community meetings, office hours, and other events by joining our distribution lists:
 
@@ -75,6 +18,17 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 This doc is meant to serve as the “one doc to rule them all” for Harbor community meetings and open discussions.
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
+
+
+==================================================================================
+
+
+Meeting Agenda and notes, See https://hackmd.io/@harbor/r14BkYaOa
+
+
+==================================================================================
+## ARCHIVE of NOTES
+==================================================================================
 
 ## December 11, 2024
 
