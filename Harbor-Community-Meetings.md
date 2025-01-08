@@ -23,11 +23,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ==================================================================================
 
 
-Meeting Agenda and notes, See https://hackmd.io/@harbor/r14BkYaOa
+**Since 2025, the meeting agenda and notes are located on HackMD --> https://hackmd.io/@harbor/r14BkYaOa**
 
 
 ==================================================================================
-## ARCHIVE of NOTES
+## ARCHIVE < 2024
 ==================================================================================
 
 ## December 11, 2024
