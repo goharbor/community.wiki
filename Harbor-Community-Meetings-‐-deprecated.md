@@ -1,7 +1,7 @@
 # This page is discontinued and we are using HackMD for the notes on this address:
 https://hackmd.io/@harbor/r14BkYaOa
 
-For achived notes please scroll down!
+For archived notes please scroll down!
 ==================================================================================
 <br>
 <br>
