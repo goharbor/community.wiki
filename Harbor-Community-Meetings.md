@@ -2,7 +2,7 @@
 
 We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](https://www.worldtimebuddy.com/?qm=1&lid=1816670,1850207,2193733,2147714,12,2643743,100,5128581,5391959&h=1816670&date=2023-1-12&sln=21-22&hf=1). We use this meeting to communicate updates to the project, listen to feedback from the Harbor community, and also collect requirements/use cases for new features. Occasionally, we may also host adhoc meetings with a specific agenda. Use the calendar link below to add the recurring meeting to your calendar.
 
-**Meeting Link**: [https://zoom.us/j/734959521](https://zoom.us/j/734959521)
+**Meeting Link**: [https://zoom-lfx.platform.linuxfoundation.org/meeting/94638442428?password=af27773e-8389-49f3-816c-666be3335c72](https://www.google.com/url?q=https://zoom-lfx.platform.linuxfoundation.org/meeting/94638442428?password%3Daf27773e-8389-49f3-816c-666be3335c72&sa=D&source=calendar&ust=1788716434877259&usg=AOvVaw2xvnvrJzYxzX0MEVikp22_) 
 
 **Meeting Agenda**: Read, comment, or add agenda items on the meeting notes --> https://hackmd.io/@harbor/r14BkYaOa.
 
