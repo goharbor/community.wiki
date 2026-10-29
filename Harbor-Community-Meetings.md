@@ -4,8 +4,9 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 
 **Meeting Link**: https://zoom-lfx.platform.linuxfoundation.org/meeting/95185496549?password=af27773e-8389-49f3-816c-666be3335c72
 
+**Calendar Link**: https://webcal.prod.itx.linuxfoundation.org/lfx/a092M00001IV44xQAD
 
-**Meeting Agenda**: Read, comment, or add agenda items on the meeting notes --> https://hackmd.io/@harbor/r14BkYaOa.
+**Meeting Agenda**: Read, comment, or add agenda items on the meeting notes --> [hackmd.io/@harbor/meetings](https://hackmd.io/@harbor/meetings)
 
 **Calendar invite**: Get calendar invites to the community meetings, office hours, and other events by joining our distribution lists:
 
