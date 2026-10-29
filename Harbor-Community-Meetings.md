@@ -24,7 +24,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 
 # Notes
-### [hackmd.io/@harbor/meetings](https://hackmd.io/@harbor/meetings)
+- ### [hackmd.io/@harbor/meetings](https://hackmd.io/@harbor/meetings)
 
 
 
